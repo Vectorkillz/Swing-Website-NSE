@@ -2,6 +2,7 @@ symbol,name,sector,industry,isin,lot_size,fno_eligible
 360ONE,360 ONE WAM LIMITED,Financial Services,Asset Management,,500,True
 ABB,ABB INDIA LIMITED,Industrials,Specialty Industrial Machinery,,125,True
 ABCAPITAL,ADITYA BIRLA CAPITAL LTD.,Financial Services,Financial Conglomerates,,1550,True
+ACUTAAS,ACUTAAS CHEMICALS LIMITED,Basic Materials,Specialty Chemicals,,150,True
 ADANIENSOL,ADANI ENERGY SOLUTION LTD,Utilities,Utilities - Independent Power Producers,,675,True
 ADANIENT,ADANI ENTERPRISES LIMITED,Energy,Thermal Coal,,309,True
 ADANIGREEN,ADANI GREEN ENERGY LTD,Utilities,Utilities - Renewable,,600,True
@@ -12,6 +13,7 @@ AMBER,AMBER ENTERPRISES (I) LTD,Consumer Cyclical,"Furnishings, Fixtures & Appli
 AMBUJACEM,AMBUJA CEMENTS LTD,Basic Materials,Building Materials,,1200,True
 ANANDRATHI,ANAND RATHI WEALTH LTD,Financial Services,Asset Management,,250,True
 ANGELONE,ANGEL ONE LIMITED,Financial Services,Capital Markets,,2500,True
+APARINDS,APAR INDUSTRIES LTD.,Industrials,Electrical Equipment & Parts,,50,True
 APLAPOLLO,APL APOLLO TUBES LTD,Basic Materials,Steel,,350,True
 APOLLOHOSP,APOLLO HOSPITALS ENTER. L,Healthcare,Medical Care Facilities,,125,True
 ASHOKLEY,ASHOK LEYLAND LTD,Industrials,Farm & Heavy Construction Machinery,,5000,True
@@ -92,7 +94,6 @@ ICICIGI,ICICI LOMBARD GIC LIMITED,Financial Services,Insurance - Diversified,,32
 ICICILIFE,ICICI LIFE INSURANCE LTD,Financial Services,Insurance - Life,,925,True
 IDEA,VODAFONE IDEA LIMITED,Communication Services,Telecom Services,,71475,True
 IDFCFIRSTB,IDFC FIRST BANK LIMITED,Financial Services,Banks - Regional,,9275,True
-IEX,INDIAN ENERGY EXC LTD,Financial Services,Capital Markets,,4350,True
 INDHOTEL,THE INDIAN HOTELS CO. LTD,Consumer Cyclical,Lodging,,1000,True
 INDIANB,INDIAN BANK,Financial Services,Banks - Regional,,1000,True
 INDIGO,INTERGLOBE AVIATION LTD,Industrials,Airlines,,150,True
@@ -101,7 +102,6 @@ INDUSTOWER,INDUS TOWERS LIMITED,Communication Services,Telecom Services,,1700,Tr
 INFY,INFOSYS LIMITED,Technology,Information Technology Services,,400,True
 INOXWIND,INOX WIND LIMITED,Industrials,Specialty Industrial Machinery,,6400,True
 IOC,INDIAN OIL CORP LTD,Energy,Oil & Gas Refining & Marketing,,4875,True
-IREDA,INDIAN RENEWABLE ENERGY,Financial Services,Credit Services,,4525,True
 IRFC,INDIAN RAILWAY FIN CORP L,Financial Services,Credit Services,,5425,True
 ITC,ITC LTD,Consumer Defensive,Tobacco,,1725,True
 JINDALSTEL,JINDAL STEEL LIMITED,Basic Materials,Steel,,625,True
@@ -197,7 +197,7 @@ TATAELXSI,TATA ELXSI LIMITED,Technology,Software - Application,,125,True
 TATAPOWER,TATA POWER CO LTD,Utilities,Utilities - Independent Power Producers,,1450,True
 TATASTEEL,TATA STEEL LIMITED,Basic Materials,Steel,,2750,True
 TCS,TATA CONSULTANCY SERV LT,Technology,Information Technology Services,,225,True
-TECHM,TECH MAHINDRA LIMITED,Technology,Information Technology Services,,600,True
+TECHM,TECH MAHINDRA LIMITED,Technology,Information Technology Services,,1200,True
 TIINDIA,TUBE INVEST OF INDIA LTD,Industrials,Conglomerates,,200,True
 TITAN,TITAN COMPANY LIMITED,Consumer Cyclical,Luxury Goods,,175,True
 TMPV,TATA MOTORS PASS VEH LTD,Consumer Cyclical,Auto Manufacturers,,1600,True
