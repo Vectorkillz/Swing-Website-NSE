@@ -2,6 +2,55 @@
   "jobs": [
     {
       "counters": {
+        "banned": 1,
+        "below_min_score": 3,
+        "breadth_above_ema200": 722,
+        "breadth_above_ema50": 841,
+        "breadth_hh_hl": 807,
+        "breadth_median_from_52w_high": -26.9957,
+        "breadth_median_roc20": 4.0741,
+        "breadth_median_rsi14": 49.2626,
+        "breadth_n": 2073,
+        "breadth_near_52w_high": 149,
+        "breadth_near_52w_low": 132,
+        "breadth_roc20_positive": 1442,
+        "breadth_rs_positive": 443,
+        "breadth_stage2": 582,
+        "breadth_stage4": 1043,
+        "breadth_vol_surge": 165,
+        "candidates_long": 7,
+        "candidates_short": 12,
+        "data_unavailable": 348,
+        "fundamentals_missing": 148,
+        "grade_a": 11,
+        "grade_ap": 4,
+        "grade_app": 0,
+        "grade_b": 0,
+        "grade_bp": 4,
+        "multibagger_strong": 86,
+        "multibagger_watch": 30,
+        "no_setup": 350,
+        "ranked_long": 7,
+        "ranked_short": 10,
+        "rejected_gate": 1552,
+        "scanned": 2421,
+        "swing_suitable": 865,
+        "universe": 2421,
+        "usable": 2073,
+        "warnings": [
+          "degraded:coverage 85.6% < 90%"
+        ]
+      },
+      "duration_s": 29.0,
+      "finished_at": "2026-12-02T08:42:13+00:00",
+      "job": "run_scan",
+      "n_errors": 0,
+      "run_id": "2026-12-01_v003_76978e60",
+      "started_at": "2026-12-02T08:41:44+00:00",
+      "status": "degraded"
+    },
+    {
+      "counters": {
         "banned": 0,
         "below_min_score": 0,
         "breadth_above_ema200": 1,
@@ -1508,22 +1557,6 @@
       "n_errors": 0,
       "run_id": null,
       "started_at": "2026-10-25T07:23:44+00:00",
-      "status": "ok"
-    },
-    {
-      "counters": {
-        "failed": 0,
-        "fetched": 118,
-        "shard": "0/20",
-        "skipped_fresh": 0,
-        "symbols": 118
-      },
-      "duration_s": 99.3,
-      "finished_at": "2026-10-24T07:43:42+00:00",
-      "job": "refresh_fundamentals",
-      "n_errors": 0,
-      "run_id": null,
-      "started_at": "2026-10-24T07:42:03+00:00",
       "status": "ok"
     },
     {

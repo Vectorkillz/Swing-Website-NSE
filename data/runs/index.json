@@ -2,6 +2,17 @@
   "runs": [
     {
       "config_version": "v003",
+      "coverage_pct": 85.63,
+      "generated_at": "2026-12-02T08:42:12+00:00",
+      "n_longs": 7,
+      "n_shorts": 10,
+      "regime": "BULL",
+      "run_id": "2026-12-01_v003_76978e60",
+      "session_date": "2026-12-01",
+      "status": "degraded"
+    },
+    {
+      "config_version": "v003",
       "coverage_pct": 0.25,
       "generated_at": "2026-12-01T00:05:35+00:00",
       "n_longs": 0,
