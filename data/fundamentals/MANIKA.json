@@ -1,0 +1,15 @@
+{
+  "avg_volume": 1436969.0,
+  "debt_equity": 0.32793,
+  "eps_growth": 88.7,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-05T11:18:49+00:00",
+  "industry": "Packaging & Containers",
+  "market_cap_cr": null,
+  "name": "MANIKA PLASTECH LIMITED",
+  "revenue_growth": 41.5,
+  "roe": null,
+  "roe_source": null,
+  "sector": "Consumer Cyclical",
+  "source": "yfinance.Ticker.info"
+}

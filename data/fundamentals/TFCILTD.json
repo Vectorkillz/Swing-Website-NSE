@@ -1,15 +1,15 @@
 {
-  "avg_volume": 12360191.0,
-  "debt_equity": 0.81939,
-  "eps_growth": 100.0,
+  "avg_volume": 11600887.0,
+  "debt_equity": 0.8271,
+  "eps_growth": 31.7,
   "fcf_positive": null,
-  "fetched_at": "2026-09-15T14:43:48+00:00",
+  "fetched_at": "2026-12-05T11:19:21+00:00",
   "industry": "Credit Services",
-  "market_cap_cr": 6397.4191104,
+  "market_cap_cr": 8083.582976,
   "name": "Tourism Finance Corporation of India Limited",
-  "revenue_growth": 98.3,
-  "roe": 11.747435482826319,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 28.7,
+  "roe": 12.380999,
+  "roe_source": "returnOnEquity",
   "sector": "Financial Services",
   "source": "yfinance.Ticker.info"
 }

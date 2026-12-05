@@ -1,0 +1,15 @@
+{
+  "avg_volume": 895369.0,
+  "debt_equity": 0.22247,
+  "eps_growth": 28.299999999999997,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-05T11:19:16+00:00",
+  "industry": "Information Technology Services",
+  "market_cap_cr": 721.1290624,
+  "name": "SRIT India Limited",
+  "revenue_growth": 28.999999999999996,
+  "roe": 11.597943748061702,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "sector": "Technology",
+  "source": "yfinance.Ticker.info"
+}

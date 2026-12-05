@@ -1,0 +1,15 @@
+{
+  "avg_volume": 9918862.0,
+  "debt_equity": null,
+  "eps_growth": 29.799999999999997,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-05T11:18:29+00:00",
+  "industry": "Engineering & Construction",
+  "market_cap_cr": 2286.3167488,
+  "name": "GLASS WALL SYSTEM (I) LTD",
+  "revenue_growth": 3.3000000000000003,
+  "roe": 23.919088871584844,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "sector": "Industrials",
+  "source": "yfinance.Ticker.info"
+}

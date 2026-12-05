@@ -1,0 +1,15 @@
+{
+  "avg_volume": 21232.0,
+  "debt_equity": 0.01954,
+  "eps_growth": 3.2,
+  "fcf_positive": false,
+  "fetched_at": "2026-12-05T11:18:19+00:00",
+  "industry": "Information Technology Services",
+  "market_cap_cr": 369.0938112,
+  "name": "CyberTech Systems and Software Limited",
+  "revenue_growth": 24.7,
+  "roe": 15.942,
+  "roe_source": "returnOnEquity",
+  "sector": "Technology",
+  "source": "yfinance.Ticker.info"
+}

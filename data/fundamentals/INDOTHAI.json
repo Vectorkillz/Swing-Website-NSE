@@ -1,15 +1,15 @@
 {
-  "avg_volume": 2287375.0,
-  "debt_equity": 0.08366,
-  "eps_growth": 18.2,
+  "avg_volume": 1352923.0,
+  "debt_equity": 0.014650000000000002,
+  "eps_growth": null,
   "fcf_positive": null,
-  "fetched_at": "2026-09-15T14:19:04+00:00",
+  "fetched_at": "2026-12-05T11:18:37+00:00",
   "industry": "Capital Markets",
-  "market_cap_cr": 503.1543296,
+  "market_cap_cr": 357.3347328,
   "name": "Indo Thai Securities Limited",
-  "revenue_growth": 43.1,
-  "roe": 24.119534765223573,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": -68.89999999999999,
+  "roe": 7.423,
+  "roe_source": "returnOnEquity",
   "sector": "Financial Services",
   "source": "yfinance.Ticker.info"
 }

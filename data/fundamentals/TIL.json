@@ -1,0 +1,15 @@
+{
+  "avg_volume": 70783.0,
+  "debt_equity": 1.6068500000000001,
+  "eps_growth": null,
+  "fcf_positive": false,
+  "fetched_at": "2026-12-05T11:19:22+00:00",
+  "industry": "Farm & Heavy Construction Machinery",
+  "market_cap_cr": 1868.8364544,
+  "name": "TIL Limited",
+  "revenue_growth": 146.5,
+  "roe": -11.715999,
+  "roe_source": "returnOnEquity",
+  "sector": "Industrials",
+  "source": "yfinance.Ticker.info"
+}

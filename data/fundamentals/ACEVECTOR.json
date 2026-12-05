@@ -1,0 +1,15 @@
+{
+  "avg_volume": 13428520.0,
+  "debt_equity": 0.13974,
+  "eps_growth": null,
+  "fcf_positive": false,
+  "fetched_at": "2026-12-05T11:18:01+00:00",
+  "industry": "Internet Retail",
+  "market_cap_cr": 1023.0710272,
+  "name": "AceVector Limited",
+  "revenue_growth": 17.0,
+  "roe": -17.111999,
+  "roe_source": "returnOnEquity",
+  "sector": "Consumer Cyclical",
+  "source": "yfinance.Ticker.info"
+}

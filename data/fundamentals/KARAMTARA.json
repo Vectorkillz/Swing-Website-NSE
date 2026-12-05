@@ -1,0 +1,15 @@
+{
+  "avg_volume": 2813753.0,
+  "debt_equity": 0.51513,
+  "eps_growth": 34.300000000000004,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-05T11:18:42+00:00",
+  "industry": "Solar",
+  "market_cap_cr": null,
+  "name": "KARAMTARA ENGINEERING L",
+  "revenue_growth": 62.0,
+  "roe": null,
+  "roe_source": null,
+  "sector": "Technology",
+  "source": "yfinance.Ticker.info"
+}

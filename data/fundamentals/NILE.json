@@ -1,15 +1,15 @@
 {
-  "avg_volume": 3258.0,
-  "debt_equity": 0.03785,
+  "avg_volume": 3832.0,
+  "debt_equity": 0.044800000000000006,
   "eps_growth": null,
-  "fcf_positive": null,
-  "fetched_at": "2026-11-07T09:24:12+00:00",
+  "fcf_positive": true,
+  "fetched_at": "2026-12-05T11:18:56+00:00",
   "industry": "Other Industrial Metals & Mining",
-  "market_cap_cr": 396.5209856,
+  "market_cap_cr": 352.0027904,
   "name": "Nile Limited",
-  "revenue_growth": 14.399999999999999,
-  "roe": 15.388835179139187,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": -19.1,
+  "roe": 12.697,
+  "roe_source": "returnOnEquity",
   "sector": "Basic Materials",
   "source": "yfinance.Ticker.info"
 }

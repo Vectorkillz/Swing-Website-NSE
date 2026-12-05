@@ -1,0 +1,15 @@
+{
+  "avg_volume": 526890.0,
+  "debt_equity": 0.50641,
+  "eps_growth": 73.2,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-05T11:19:19+00:00",
+  "industry": "Engineering & Construction",
+  "market_cap_cr": 647.9423488,
+  "name": "Swastika Infra Limited",
+  "revenue_growth": 41.699999999999996,
+  "roe": 12.83046755568195,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "sector": "Industrials",
+  "source": "yfinance.Ticker.info"
+}

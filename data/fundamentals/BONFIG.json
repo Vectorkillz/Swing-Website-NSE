@@ -1,0 +1,15 @@
+{
+  "avg_volume": 2788801.0,
+  "debt_equity": 0.0007599999999999999,
+  "eps_growth": 38.2,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-05T11:18:14+00:00",
+  "industry": "Specialty Industrial Machinery",
+  "market_cap_cr": 15039.6665856,
+  "name": "Bonfiglioli Transmissions Limited",
+  "revenue_growth": 30.2,
+  "roe": 29.589587763424053,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "sector": "Industrials",
+  "source": "yfinance.Ticker.info"
+}
