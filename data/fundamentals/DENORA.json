@@ -1,15 +1,15 @@
 {
-  "avg_volume": 5692.0,
+  "avg_volume": 4806.0,
   "debt_equity": null,
-  "eps_growth": 96.7,
-  "fcf_positive": null,
-  "fetched_at": "2026-10-17T07:17:02+00:00",
+  "eps_growth": null,
+  "fcf_positive": false,
+  "fetched_at": "2026-12-12T17:30:28+00:00",
   "industry": "Electrical Equipment & Parts",
-  "market_cap_cr": 370.9408,
+  "market_cap_cr": 337.1513344,
   "name": "De Nora India Limited",
-  "revenue_growth": -16.0,
-  "roe": 9.436027303456898,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": -2.1999999999999997,
+  "roe": 4.4320002,
+  "roe_source": "returnOnEquity",
   "sector": "Industrials",
   "source": "yfinance.Ticker.info"
 }

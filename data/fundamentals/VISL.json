@@ -1,15 +1,15 @@
 {
-  "avg_volume": 51869287.0,
-  "debt_equity": null,
+  "avg_volume": 16292964.0,
+  "debt_equity": 0.78094,
   "eps_growth": null,
   "fcf_positive": null,
-  "fetched_at": "2026-09-16T04:57:43+00:00",
+  "fetched_at": "2026-12-12T17:31:37+00:00",
   "industry": "Steel",
-  "market_cap_cr": 12133.9338752,
+  "market_cap_cr": 9100.587008,
   "name": "Vedanta Iron and Steel Limited",
-  "revenue_growth": 12.3,
-  "roe": null,
-  "roe_source": null,
+  "revenue_growth": -5.6000000000000005,
+  "roe": 7.617033290557464,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
   "sector": "Basic Materials",
   "source": "yfinance.Ticker.info"
 }

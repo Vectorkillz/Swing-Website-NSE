@@ -1,15 +1,15 @@
 {
-  "avg_volume": 178758.0,
-  "debt_equity": 0.11692999999999999,
+  "avg_volume": 433981.0,
+  "debt_equity": 3.45372,
   "eps_growth": null,
-  "fcf_positive": null,
-  "fetched_at": "2026-09-15T14:43:34+00:00",
+  "fcf_positive": false,
+  "fetched_at": "2026-12-12T17:31:30+00:00",
   "industry": "Specialty Industrial Machinery",
-  "market_cap_cr": 12554.5889792,
+  "market_cap_cr": 12013.8153984,
   "name": "Tega Industries Limited",
-  "revenue_growth": 384.0,
-  "roe": 0.6250845086903309,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 949.4999999999999,
+  "roe": -4.303,
+  "roe_source": "returnOnEquity",
   "sector": "Industrials",
   "source": "yfinance.Ticker.info"
 }

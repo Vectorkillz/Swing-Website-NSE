@@ -1,0 +1,15 @@
+{
+  "avg_volume": 13164567.0,
+  "debt_equity": 0.48451,
+  "eps_growth": null,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-12T17:30:48+00:00",
+  "industry": "Software - Infrastructure",
+  "market_cap_cr": 1280239.3636864,
+  "name": "Jio Platforms Limited",
+  "revenue_growth": 11.4,
+  "roe": 8.745118089618579,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "sector": "Technology",
+  "source": "yfinance.Ticker.info"
+}

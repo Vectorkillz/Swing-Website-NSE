@@ -1,15 +1,15 @@
 {
-  "avg_volume": 6174280.0,
-  "debt_equity": 3.9344200000000003,
-  "eps_growth": 28.199999999999996,
+  "avg_volume": 5304347.0,
+  "debt_equity": 4.227320000000001,
+  "eps_growth": 32.4,
   "fcf_positive": null,
-  "fetched_at": "2026-09-26T08:05:28+00:00",
+  "fetched_at": "2026-12-12T17:30:55+00:00",
   "industry": "Credit Services",
-  "market_cap_cr": 71180.4125184,
+  "market_cap_cr": 67228.2312704,
   "name": "L&T Finance Limited",
-  "revenue_growth": 29.299999999999997,
-  "roe": 11.328742445541378,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 31.4,
+  "roe": 12.331,
+  "roe_source": "returnOnEquity",
   "sector": "Financial Services",
   "source": "yfinance.Ticker.info"
 }

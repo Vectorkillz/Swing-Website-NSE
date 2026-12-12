@@ -1,15 +1,15 @@
 {
-  "avg_volume": 448226.0,
-  "debt_equity": 0.33749,
+  "avg_volume": 51300.0,
+  "debt_equity": 0.5991,
   "eps_growth": null,
-  "fcf_positive": null,
-  "fetched_at": "2026-09-15T14:13:46+00:00",
+  "fcf_positive": false,
+  "fetched_at": "2026-12-12T17:30:35+00:00",
   "industry": "Chemicals",
-  "market_cap_cr": 825.7646592,
+  "market_cap_cr": 692.1420288,
   "name": "Gem Aromatics Limited",
-  "revenue_growth": 12.8,
-  "roe": -3.2078028078531267,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 16.2,
+  "roe": -4.24,
+  "roe_source": "returnOnEquity",
   "sector": "Basic Materials",
   "source": "yfinance.Ticker.info"
 }

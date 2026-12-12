@@ -1,15 +1,15 @@
 {
-  "avg_volume": 1745767.0,
+  "avg_volume": 2045430.0,
   "debt_equity": null,
-  "eps_growth": 35.099999999999994,
+  "eps_growth": 51.1,
   "fcf_positive": null,
-  "fetched_at": "2026-09-15T05:48:43+00:00",
+  "fetched_at": "2026-12-12T17:30:15+00:00",
   "industry": "Banks - Regional",
-  "market_cap_cr": 78044.168192,
+  "market_cap_cr": 77546.0814848,
   "name": "AU Small Finance Bank Limited",
-  "revenue_growth": 29.799999999999997,
-  "roe": 1.1324935908929237,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 36.0,
+  "roe": 15.716,
+  "roe_source": "returnOnEquity",
   "sector": "Financial Services",
   "source": "yfinance.Ticker.info"
 }

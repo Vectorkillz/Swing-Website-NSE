@@ -1,15 +1,15 @@
 {
-  "avg_volume": 16095.0,
-  "debt_equity": 0.81238,
+  "avg_volume": 13420.0,
+  "debt_equity": 1.95052,
   "eps_growth": null,
-  "fcf_positive": null,
-  "fetched_at": "2026-09-15T14:31:25+00:00",
+  "fcf_positive": true,
+  "fetched_at": "2026-12-12T17:31:07+00:00",
   "industry": "Drug Manufacturers - Specialty & Generic",
-  "market_cap_cr": 13.5143744,
+  "market_cap_cr": 12.6280512,
   "name": "Ortin Global Limited",
-  "revenue_growth": -59.8,
-  "roe": -83.48781862332153,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 124.30000000000001,
+  "roe": -69.319,
+  "roe_source": "returnOnEquity",
   "sector": "Healthcare",
   "source": "yfinance.Ticker.info"
 }

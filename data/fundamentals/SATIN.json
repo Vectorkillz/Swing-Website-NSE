@@ -1,15 +1,15 @@
 {
-  "avg_volume": 490087.0,
-  "debt_equity": 3.8333,
-  "eps_growth": 172.0,
+  "avg_volume": 528176.0,
+  "debt_equity": 3.7799,
+  "eps_growth": 230.79999999999998,
   "fcf_positive": null,
-  "fetched_at": "2026-09-15T14:37:41+00:00",
+  "fetched_at": "2026-12-12T17:31:18+00:00",
   "industry": "Credit Services",
-  "market_cap_cr": 2363.4225152,
+  "market_cap_cr": 2749.7003008,
   "name": "Satin Creditcare Network Limited",
-  "revenue_growth": 26.3,
-  "roe": 14.310204602802912,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 31.900000000000002,
+  "roe": 18.365000000000002,
+  "roe_source": "returnOnEquity",
   "sector": "Financial Services",
   "source": "yfinance.Ticker.info"
 }

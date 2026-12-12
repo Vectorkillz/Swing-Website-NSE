@@ -1,15 +1,15 @@
 {
-  "avg_volume": 72621.0,
-  "debt_equity": 0.0025800000000000003,
-  "eps_growth": null,
+  "avg_volume": 320983.0,
+  "debt_equity": 0.00255,
+  "eps_growth": -93.10000000000001,
   "fcf_positive": null,
-  "fetched_at": "2026-09-19T07:38:07+00:00",
+  "fetched_at": "2026-12-12T17:30:39+00:00",
   "industry": "Specialty Business Services",
-  "market_cap_cr": 1313.8051072,
+  "market_cap_cr": 1645.23264,
   "name": "Gyftr Limited",
   "revenue_growth": null,
-  "roe": 5.242999999999999,
-  "roe_source": "returnOnEquity",
+  "roe": 4.067225669579173,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
   "sector": "Industrials",
   "source": "yfinance.Ticker.info"
 }

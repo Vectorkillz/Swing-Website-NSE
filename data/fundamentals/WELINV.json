@@ -1,0 +1,15 @@
+{
+  "avg_volume": 1372.0,
+  "debt_equity": null,
+  "eps_growth": null,
+  "fcf_positive": true,
+  "fetched_at": "2026-12-12T17:31:38+00:00",
+  "industry": "Capital Markets",
+  "market_cap_cr": 787.9390208,
+  "name": "Welspun Investments and Commercials Limited",
+  "revenue_growth": 136.4,
+  "roe": 0.43299999999999994,
+  "roe_source": "returnOnEquity",
+  "sector": "Financial Services",
+  "source": "yfinance.Ticker.info"
+}
