@@ -7,7 +7,6 @@ symbol,name,sector,industry,isin,lot_size,fno_eligible
 3PLAND,3P Land Holdings Limited,,,INE105C01023,,False
 5PAISA,5Paisa Capital Limited,,,INE618L01018,,False
 63MOONS,63 moons technologies limited,,,INE111B01023,,False
-A2ZINFRA,A2Z Infra Engineering Limited,,,INE619I01012,,False
 AAATECH,AAA Technologies Limited,,,INE0D0U01013,,False
 AADHARHFC,Aadhar Housing Finance Limited,,,INE883F01010,,False
 AAKASH,Aakash Exploration Services Limited,,,INE087Z01024,,False
@@ -159,7 +158,6 @@ APOLSINHOT,Apollo Sindoori Hotels Limited,,,INE451F01024,,False
 APOORVA,Apoorva Leasing Finance and Investment Company Limited,,,INE217S01014,,False
 APTECHT,Aptech Limited,,,INE266F01018,,False
 APTUS,Aptus Value Housing Finance India Limited,,,INE852O01025,,False
-AQYLON,Aqylon Nexus Limited,,,INE416A01051,,False
 ARCHIDPLY,Archidply Industries Limited,,,INE877I01016,,False
 ARCHIES,Archies Limited,,,INE731A01020,,False
 ARCIL,Asset Reconstruction Company (India) Limited,,,INE148G01016,,False
@@ -262,6 +260,7 @@ BAJAJHFL,Bajaj Housing Finance Limited,,,INE377Y01014,,False
 BAJAJHIND,Bajaj Hindusthan Sugar Limited,,,INE306A01021,,False
 BAJAJHLDNG,Bajaj Holdings & Investment Limited,,,INE118A01012,,False
 BAJAJINDEF,Indef Manufacturing Limited,,,INE0O9T01021,,False
+BAJAJNIV,Bajaj Nivesh Limited,,,INE288A01013,,False
 BAJAJST,Bajaj Steel Industries Limited,,,INE704G01024,,False
 BAJEL,Bajel Projects Limited,,,INE0KQN01018,,False
 BAJFINANCE,Bajaj Finance Limited,,,INE296A01032,,False
@@ -355,7 +354,6 @@ BLUESTONE,BlueStone Jewellery and Lifestyle Limited,,,INE304W01038,,False
 BLUSPRING,Bluspring Enterprises Limited,,,INE0U4101014,,False
 BMWVENTLTD,BMW Ventures Limited,,,INE965W01036,,False
 BNAGROCHEM,BN Agrochem Limited,,,INE00HZ01029,,False
-BNALTD,B & A Limited,,,INE489D01011,,False
 BOHRAIND,Bohra Industries Limited,,,INE802W01023,,False
 BOMDYEING,Bombay Dyeing & Mfg Company Limited,,,INE032A01023,,False
 BONDADA,Bondada Engineering Limited,,,INE0Q8P01029,,False
@@ -388,6 +386,7 @@ BUILDPRO,Shankara Buildpro Limited,,,INE24OJ01029,,False
 BUTTERFLY,Butterfly Gandhimathi Appliances Limited,,,INE295F01017,,False
 BVCL,Barak Valley Cements Limited,,,INE139I01011,,False
 BYKE,The Byke Hospitality Ltd,,,INE319B01014,,False
+CALSOFT,California Software Company Limited,,,INE526B01014,,False
 CAMLINFINE,Camlin Fine Sciences Limited,,,INE052I01032,,False
 CAMPUS,Campus Activewear Limited,,,INE278Y01022,,False
 CAMS,Computer Age Management Services Limited,,,INE596I01020,,False
@@ -486,7 +485,6 @@ CRAVATEX,Cravatex Limited,,,INE145E01017,,False
 CREATIVEYE,Creative Eye Limited,,,INE230B01021,,False
 CREDITACC,CREDITACCESS GRAMEEN LIMITED,,,INE741K01010,,False
 CREST,Crest Ventures Limited,,,INE559D01011,,False
-CRESTO,CRESTO TECHNO LIMITED,,,INE203Y01012,,False
 CRISIL,Crisil Limited,,,INE007A01025,,False
 CRIZAC,Crizac Limited,,,INE0S4R01014,,False
 CROMPTON,Crompton Greaves Consumer Electricals Limited,,,INE299U01018,,False
@@ -504,6 +502,7 @@ CYBERTECH,Cybertech Systems And Software Limited,,,INE214A01019,,False
 CYIENT,Cyient Limited,,,INE136B01020,,False
 CYIENTDLM,Cyient DLM Limited,,,INE055S01018,,False
 DABUR,Dabur India Limited,,,INE016A01026,,False
+DAICHI,Dai-Ichi Karkaria Limited,,,INE928C01010,,False
 DALBHARAT,Dalmia Bharat Limited,,,INE00R701025,,False
 DALMIASUG,Dalmia Bharat Sugar and Industries Limited,,,INE495A01022,,False
 DAMCAPITAL,Dam Capital Advisors Limited,,,INE284H01025,,False
@@ -576,7 +575,6 @@ DNAMEDIA,Diligent Media Corporation Limited,,,INE016M01021,,False
 DODLA,Dodla Dairy Limited,,,INE021O01019,,False
 DOLATALGO,Dolat Algotech Limited,,,INE966A01022,,False
 DOLLAR,Dollar Industries Limited,,,INE325C01035,,False
-DOLLEX,Dollex Agrotech Limited,,,INE0JHH01011,,False
 DOLPHIN,Dolphin Offshore Enterprises (India) Limited,,,INE920A01037,,False
 DOMS,DOMS Industries Limited,,,INE321T01012,,False
 DONEAR,Donear Industries Limited,,,INE668D01028,,False
@@ -638,6 +636,7 @@ EMPIND,Empire Industries Limited,,,INE515H01014,,False
 EMPOWER,Empower India Limited,,,INE507F01023,,False
 EMSLIMITED,EMS Limited,,,INE0OV601013,,False
 EMUDHRA,eMudhra Limited,,,INE01QM01018,,False
+ENCUBE,Encube Ethicals Limited,,,INE302V01026,,False
 ENDURANCE,Endurance Technologies Limited,,,INE913H01037,,False
 ENERGYDEV,Energy Development Company Limited,,,INE306C01019,,False
 ENGINERSIN,Engineers India Limited,,,INE510A01028,,False
@@ -798,7 +797,6 @@ GOLDTECH,AION-TECH SOLUTIONS LIMITED,,,INE805A01014,,False
 GOODLUCK,Goodluck India Limited,,,INE127I01024,,False
 GOODYEAR,Goodyear India Limited,,,INE533A01012,,False
 GOPAL,Gopal Snacks Limited,,,INE0L9R01028,,False
-GOYALALUM,Goyal Aluminiums Limited,,,INE705X01026,,False
 GPIL,Godawari Power And Ispat limited,,,INE177H01039,,False
 GPPL,Gujarat Pipavav Port Limited,,,INE517F01014,,False
 GPTHEALTH,GPT Healthcare Limited,,,INE486R01017,,False
@@ -835,15 +833,14 @@ GUJAPOLLO,Gujarat Apollo Industries Limited,,,INE826C01016,,False
 GUJENERGY,GUJARAT ENERGY LIMITED,,,INE844O01030,,False
 GUJTHEM,Gujarat Themis Biosyn Limited,,,INE942C01045,,False
 GULFOILLUB,Gulf Oil Lubricants India Limited,,,INE635Q01029,,False
+GULFPETRO,GP Petroleums Limited,,,INE586G01017,,False
 GULPOLY,Gulshan Polyols Limited,,,INE255D01024,,False
 GVPIL,GE Power India Limited,,,INE878A01011,,False
 GVPTECH,GVP Infotech Limited,,,INE382T01030,,False
 GVT&D,GE Vernova T&D India Limited,,,INE200A01026,,False
 GYFTR,Gyftr Limited,,,INE724A01017,,False
 HAL,Hindustan Aeronautics Limited,,,INE066F01020,,False
-HALDER,Halder Venture Limited,,,INE115S01010,,False
 HALDYNGL,Haldyn Glass Limited,,,INE506D01020,,False
-HALEOSLABS,HALEOS LABS LIMITED,,,INE320X01016,,False
 HAPPSTMNDS,Happiest Minds Technologies Limited,,,INE419U01012,,False
 HAPPYFORGE,Happy Forgings Limited,,,INE330T01021,,False
 HARIOMPIPE,Hariom Pipe Industries Limited,,,INE00EV01017,,False
@@ -872,6 +869,7 @@ HEADSUP,Heads UP Ventures Limited,,,INE759V01019,,False
 HEALTHX,Health X Platform Limited,,,INE019J01013,,False
 HECPROJECT,HEC Infra Projects Limited,,,INE558R01013,,False
 HEGAM,HEG Advanced Materials Limited,,,INE545A01024,,False
+HEGRAPHITE,HEG Limited,,,INE0Y9J01020,,False
 HEIDELBERG,HeidelbergCement India Limited,,,INE578A01017,,False
 HEMIPROP,Hemisphere Properties India Limited,,,INE0AJG01018,,False
 HERANBA,Heranba Industries Limited,,,INE694N01015,,False
@@ -882,6 +880,7 @@ HESTERBIO,Hester Biosciences Limited,,,INE782E01017,,False
 HEXAGON,Hexagon Nutrition Limited,,,INE0JUI01012,,False
 HEXATRADEX,Hexa Tradex Limited,,,INE750M01017,,False
 HEXT,Hexaware Technologies Limited,,,INE093A01041,,False
+HFCL,HFCL Limited,,,INE548A01028,,False
 HGINFRA,H.G. Infra Engineering Limited,,,INE926X01010,,False
 HGM,HandsOn Global Management (HGM) Limited,,,INE596H01014,,False
 HGS,Hinduja Global Solutions Limited,,,INE170I01016,,False
@@ -896,7 +895,6 @@ HINDCOPPER,Hindustan Copper Limited,,,INE531E01026,,False
 HINDOILEXP,Hindustan Oil Exploration Company Limited,,,INE345A01011,,False
 HINDPETRO,Hindustan Petroleum Corporation Limited,,,INE094A01015,,False
 HINDUNILVR,Hindustan Unilever Limited,,,INE030A01027,,False
-HINDWAREAP,Hindware Home Innovation Limited,,,INE05AN01011,,False
 HINDZINC,Hindustan Zinc Limited,,,INE267A01025,,False
 HIRECT,Hirect Limited,,,INE835D01023,,False
 HISARMETAL,Hisar Metal Industries Limited,,,INE598C01011,,False
@@ -1002,6 +1000,7 @@ INOXINDIA,INOX India Limited,,,INE616N01034,,False
 INOXWIND,Inox Wind Limited,,,INE066P01011,,False
 INSECTICID,Insecticides (India) Limited,,,INE070I01018,,False
 INSPIRISYS,Inspirisys Solutions Limited,,,INE020G01017,,False
+INTEGRIS,Integris Medtech Limited,,,INE05GT01023,,False
 INTELLECT,Intellect Design Arena Limited,,,INE306R01017,,False
 INTENTECH,Intense Technologies Limited,,,INE781A01025,,False
 INTERARCH,Interarch Building Solutions Limited,,,INE00M901026,,False
@@ -1108,6 +1107,7 @@ KAJARIACER,Kajaria Ceramics Limited,,,INE217B01036,,False
 KAKATCEM,Kakatiya Cement Sugar & Industries Limited,,,INE437B01014,,False
 KALAMANDIR,Sai Silks (Kalamandir) Limited,,,INE438K01021,,False
 KALPATARU,Kalpataru Limited,,,INE227J01012,,False
+KALYANIFRG,Kalyani Forge Limited,,,INE314G01014,,False
 KALYANKJIL,Kalyan Jewellers India Limited,,,INE303R01014,,False
 KAMAHOLD,Kama Holdings Limited,,,INE411F01010,,False
 KAMANWALA,Kamanwala Housing Construction Limited,,,INE344D01018,,False
@@ -1120,7 +1120,7 @@ KANCOTEA,Kanco Tea & Industries Limited,,,INE398L01017,,False
 KANOHAR,Kanohar Electricals Limited,,,INE877D01025,,False
 KANPRPLA,Kanpur Plastipack Limited,,,INE694E01014,,False
 KANSAINER,Kansai Nerolac Paints Limited,,,INE531A01024,,False
-KAPSTON,Kapston Services Limited,,,INE542Z01028,,False
+KAPSTON,Kapston Services Limited,,,INE542Z01036,,False
 KARAMTARA,Karamtara Engineering Limited,,,INE590T01012,,False
 KARMAENG,Karma Energy Limited,,,INE725L01011,,False
 KARURVYSYA,Karur Vysya Bank Limited,,,INE036D01028,,False
@@ -1164,7 +1164,6 @@ KKCL,Kewal Kiran Clothing Limited,,,INE401H01017,,False
 KLBRENG-B,Kilburn Engineering Limited,,,INE338F01015,,False
 KMCSHIL,K M C Speciality Hospitals (India) Limited,,,INE879K01018,,False
 KMEW,Knowledge Marine & Engineering Works Limited,,,INE0CJD01037,,False
-KMSUGAR,K.M.Sugar Mills Limited,,,INE157H01023,,False
 KNACK,Knack Packaging Limited,,,INE17QZ01016,,False
 KNAGRI,KN Agri Resources Limited,,,INE0KNW01016,,False
 KNRCON,KNR Constructions Limited,,,INE634I01029,,False
@@ -1269,6 +1268,7 @@ LUMINO,Lumino Industries Limited,,,INE185Q01025,,False
 LUPIN,Lupin Limited,,,INE326A01037,,False
 LUXIND,Lux Industries Limited,,,INE150G01020,,False
 LXCHEM,Laxmi Organic Industries Limited,,,INE576O01020,,False
+LYKALABS,Lyka Labs Limited,,,INE933A01014,,False
 M&M,Mahindra & Mahindra Limited,,,INE101A01026,,False
 M&MFIN,Mahindra & Mahindra Financial Services Limited,,,INE774D01024,,False
 MAANALU,Maan Aluminium Limited,,,INE215I01027,,False
@@ -1287,7 +1287,6 @@ MAHEPC,Mahindra EPC Irrigation Limited,,,INE215D01010,,False
 MAHESHWARI,Maheshwari Logistics Limited,,,INE263W01010,,False
 MAHLIFE,Mahindra Lifespace Developers Limited,,,INE813A01018,,False
 MAHLOG,Mahindra Logistics Limited,,,INE766P01016,,False
-MAHSCOOTER,Maharashtra Scooters Limited,,,INE288A01013,,False
 MAHSEAMLES,Maharashtra Seamless Limited,,,INE271B01025,,False
 MAITHANALL,Maithan Alloys Limited,,,INE683C01011,,False
 MAJESAUT,Majestic Auto Limited,,,INE201B01022,,False
@@ -1374,7 +1373,6 @@ MITTAL,Mittal Life Style Limited,,,INE997Y01027,,False
 MKEXIM,M.K. Exim (India) Limited,,,INE227F01010,,False
 MKJEWELS,M. K. Sons Fine Jewels Limited,,,INE2IXO01012,,False
 MKPL,M K Proteins Limited,,,INE964W01021,,False
-MLKFOOD,Milkfood Limited,,,INE588G01021,,False
 MMFL,MM Forgings Limited,,,INE227C01017,,False
 MMP,MMP Industries Limited,,,INE511Y01018,,False
 MMTC,MMTC Limited,,,INE123F01029,,False
@@ -1458,7 +1456,6 @@ NDLVENTURE,NDL Ventures Limited,,,INE353A01023,,False
 NDRAUTO,Ndr Auto Components Limited,,,INE07OG01012,,False
 NDTV,New Delhi Television Limited,,,INE155G01029,,False
 NEAGI,Neelamalai Agro Industries Limited,,,INE605D01012,,False
-NECCLTD,North Eastern Carrying Corporation Limited,,,INE553C01016,,False
 NECLIFE,Nectar Lifesciences Limited,,,INE023H01027,,False
 NELCAST,Nelcast Limited,,,INE189I01024,,False
 NELCO,NELCO Limited,,,INE045B01015,,False
@@ -1487,9 +1484,9 @@ NILASPACES,Nila Spaces Limited,,,INE00S901012,,False
 NILE,Nile Limited,,,INE445D01013,,False
 NILKAMAL,Nilkamal Limited,,,INE310A01015,,False
 NIMBSPROJ,Nimbus Projects Limited,,,INE875B01015,,False
-NINSYS,NINtec Systems Limited,,,INE395U01014,,False
 NIPPOBATRY,Indo-National Limited,,,INE567A01028,,False
 NIRAJ,Niraj Cement Structurals Limited,,,INE368I01016,,False
+NIRAJISPAT,Niraj Ispat Industries Limited,,,INE326T01011,,False
 NIRLON,Nirlon Limited,,,INE910A01012,,False
 NITCO,Nitco Limited,,,INE858F01012,,False
 NITINSPIN,Nitin Spinners Limited,,,INE229H01012,,False
@@ -1558,7 +1555,6 @@ ORIENTTECH,Orient Technologies Limited,,,INE0PPK01015,,False
 ORIRAIL,Oriental Rail Infrastructure Limited,,,INE457G01029,,False
 ORISSAMINE,The Orissa Minerals Development Company Limited,,,INE725E01024,,False
 ORKLAINDIA,Orkla India Limited,,,INE16NZ01023,,False
-ORTINGLOBE,ORTIN GLOBAL LIMITED,,,INE749B01020,,False
 OSWALAGRO,Oswal Agro Mills Limited,,,INE142A01012,,False
 OSWALGREEN,Oswal Greentech Limited,,,INE143A01010,,False
 OSWALPUMPS,Oswal Pumps Limited,,,INE0BYP01024,,False
@@ -1575,6 +1571,7 @@ PANAMAPET,Panama Petrochem Limited,,,INE305C01029,,False
 PANCHMAHQ,Panchmahal Steel Limited,,,INE798F01010,,False
 PANORAMA,Panorama Studios International Limited,,,INE258R01028,,False
 PANSARI,Pansari Developers Limited,,,INE697V01011,,False
+PAR,Par Drugs And Chemicals Limited,,,INE04LG01015,,False
 PARACABLES,Paramount Communications Limited,,,INE074B01023,,False
 PARADEEP,Paradeep Phosphates Limited,,,INE088F01024,,False
 PARAGMILK,Parag Milk Foods Limited,,,INE883N01014,,False
@@ -1699,6 +1696,7 @@ PVRINOX,PVR INOX Limited,,,INE191H01014,,False
 PVSL,Popular Vehicles and Services Limited,,,INE772T01024,,False
 PWL,Physicswallah Limited,,,INE0LP301011,,False
 PYRAMID,Pyramid Technoplast Limited,,,INE0MIS01010,,False
+QMSMEDI,QMS Medical Allied Services Limited,,,INE0FMW01018,,False
 QPOWER,Quality Power Electrical Equipments Limited,,,INE0SII01026,,False
 QUADFUTURE,Quadrant Future Tek Limited,,,INE0LRY01011,,False
 QUESS,Quess Corp Limited,,,INE615P01015,,False
@@ -1712,6 +1710,7 @@ RADIOCITY,Music Broadcast Limited,,,INE919I01024,,False
 RAILTEL,Railtel Corporation Of India Limited,,,INE0DD101019,,False
 RAIN,Rain Industries Limited,,,INE855B01025,,False
 RAINBOW,Rainbow Childrens Medicare Limited,,,INE961O01016,,False
+RAJCC,Raj Consumer Care Limited,,,INE294G01026,,False
 RAJMET,Rajnandini Metal Limited,,,INE00KV01022,,False
 RAJOOENG,Rajoo Engineers Limited,,,INE535F01024,,False
 RAJPALAYAM,Rajapalayam Mills Limited,,,INE296E01026,,False
@@ -1732,7 +1731,6 @@ RANEHOLDIN,Rane Holdings Limited,,,INE384A01010,,False
 RATEGAIN,Rategain Travel Technologies Limited,,,INE0CLI01024,,False
 RATNAMANI,Ratnamani Metals & Tubes Limited,,,INE703B01027,,False
 RATNAVEER,Ratnaveer Precision Engineering Limited,,,INE05CZ01011,,False
-RAYMOND,Raymond Limited,,,INE301A01014,,False
 RAYMONDLSL,Raymond Lifestyle Limited,,,INE02ID01020,,False
 RAYMONDREL,Raymond Realty Limited,,,INE1SY401010,,False
 RBA,Restaurant Brands Asia Limited,,,INE07T201019,,False
@@ -1773,9 +1771,9 @@ RKSWAMY,R K Swamy Limited,,,INE0NQ801033,,False
 RMC,RMC Switchgears Limited,,,INE655V01019,,False
 RMDRIP,R M Drip and Sprinklers Systems Limited,,,INE219Y01026,,False
 RML,Rane (Madras) Limited,,,INE050H01012,,False
+RNBDENIMS,R&B Denims Limited,,,INE012Q01039,,False
 ROHLTD,Royal Orchid Hotels Limited,,,INE283H01019,,False
 ROLEXRINGS,Rolex Rings Limited,,,INE645S01024,,False
-ROML,Raj Oil Mills Limited,,,INE294G01026,,False
 ROSSARI,Rossari Biotech Limited,,,INE02A801020,,False
 ROSSELLIND,Rossell India Limited,,,INE847C01020,,False
 ROSSTECH,Rossell Techsys Limited,,,INE0OJW01016,,False
@@ -1830,7 +1828,6 @@ SAKAR,Sakar Healthcare Limited,,,INE732S01012,,False
 SAKHTISUG,Sakthi Sugars Limited,,,INE623A01011,,False
 SAKSOFT,Saksoft Limited,,,INE667G01023,,False
 SAKUMA,Sakuma Exports Limited,,,INE190H01024,,False
-SALASAR,Salasar Techno Engineering Limited,,,INE170V01027,,False
 SALONA,Salona Cotspin Limited,,,INE498E01010,,False
 SALSTEEL,S.A.L. Steel Limited,,,INE658G01014,,False
 SALZERELEC,Salzer Electronics Limited,,,INE457F01013,,False
@@ -1904,6 +1901,7 @@ SGMART,SG Mart Limited,,,INE385F01024,,False
 SGRL,Shree Ganesh Remedies Limited,,,INE414Y01015,,False
 SHADOWFAX,Shadowfax Technologies Limited,,,INE12UN01015,,False
 SHAH,Shah Metacorp Limited,,,INE482J01021,,False
+SHAHALLOYS,Shah Alloys Limited,,,INE640C01011,,False
 SHAHINVEST,Shah Investor's Home Limited,,,INE029N01014,,False
 SHAILY,Shaily Engineering Plastics Limited,,,INE151G01028,,False
 SHAKTIPUMP,Shakti Pumps (India) Limited,,,INE908D01010,,False
@@ -1959,7 +1957,6 @@ SIEMENS,Siemens Limited,,,INE003A01024,,False
 SIGACHI,Sigachi Industries Limited,,,INE0D0K01022,,False
 SIGIND,Signet Industries Limited,,,INE529F01035,,False
 SIGMA,Sigma Solve Limited,,,INE0A0S01028,,False
-SIGMAADV,SIGMA ADVANCED SYSTEMS LIMITED,,,INE933B01012,,False
 SIGNATURE,Signatureglobal (India) Limited,,,INE903U01023,,False
 SIGNPOST,Signpost India Limited,,,INE0KGZ01021,,False
 SIKA,Sika Interplant Systems Limited,,,INE438E01032,,False
@@ -1978,6 +1975,7 @@ SIS,SIS LIMITED,,,INE285J01028,,False
 SIYSIL,Siyaram Silk Mills Limited,,,INE076B01028,,False
 SJS,S.J.S. Enterprises Limited,,,INE284S01014,,False
 SJVN,SJVN Limited,,,INE002L01015,,False
+SKCIL,Shri Keshav Cements and Infra Limited,,,INE260E01014,,False
 SKFINDIA,SKF India Limited,,,INE640A01023,,False
 SKFINDUS,SKF India (Industrial) Limited,,,INE2J8701016,,False
 SKIPPER,Skipper Limited,,,INE439E01022,,False
@@ -2008,7 +2006,7 @@ SONATSOFTW,Sonata Software Limited,,,INE269A01021,,False
 SOTL,Savita Oil Technologies Limited,,,INE035D01020,,False
 SOUTHBANK,The South Indian Bank Limited,,,INE683A01023,,False
 SOUTHWEST,South West Pinnacle Exploration Limited,,,INE980Y01015,,False
-SPAL,S. P. Apparels Limited,,,INE212I01016,,False
+SPAL,S. P. Apparels Limited,,,INE212I01024,,False
 SPANDANA,Spandana Sphoorty Financial Limited,,,INE572J01011,,False
 SPARC,Sun Pharma Advanced Research Company Limited,,,INE232I01014,,False
 SPCENET,Spacenet Enterprises India Limited,,,INE970N01027,,False
@@ -2106,6 +2104,7 @@ SVGLOBAL,S V Global Mill Limited,,,INE159L01013,,False
 SVLL,Shree Vasu Logistics Limited,,,INE00CE01017,,False
 SVPGLOB,SVP GLOBAL TEXTILES LIMITED,,,INE308E01029,,False
 SWANCORP,SWAN CORP LIMITED,,,INE665A01038,,False
+SWARA,Swara Baby Products Limited,,,INE1CDT01026,,False
 SWARAJ,Swaraj Suiting Limited,,,INE0GMR01016,,False
 SWARAJENG,Swaraj Engines Limited,,,INE277A01016,,False
 SWASTIKAIN,Swastika Infra Limited,,,INE1QJA01015,,False
@@ -2122,7 +2121,6 @@ SYSTMTXC,Systematix Corporate Services Limited,,,INE356B01024,,False
 TAALTECH,Taal Tech Limited,,,INE524T01029,,False
 TAINWALCHM,Tainwala Chemical and Plastic (I) Limited,,,INE123C01018,,False
 TAJGVK,Taj GVK Hotels & Resorts Limited,,,INE586B01026,,False
-TAKE,TAKE Limited,,,INE142I01023,,False
 TALBROAUTO,Talbros Automotive Components Limited,,,INE187D01029,,False
 TAMBOLIIN,Tamboli Industries Limited,,,INE864J01012,,False
 TANAA,Taneja Aerospace & Aviation Limited,,,INE692C01020,,False
@@ -2179,7 +2177,6 @@ THELEELA,Leela Palaces Hotels & Resorts Limited,,,INE0AQ201015,,False
 THEMISMED,Themis Medicare Limited,,,INE083B01024,,False
 THERMAX,Thermax Limited,,,INE152A01029,,False
 THOMASCOOK,Thomas Cook  (India)  Limited,,,INE332A01027,,False
-THOMASCOTT,Thomas Scott (India) Limited,,,INE480M01011,,False
 THYROCARE,Thyrocare Technologies Limited,,,INE594H01019,,False
 TI,Tilaknagar Industries Limited,,,INE133E01013,,False
 TICL,Twamev Construction and Infrastructure Limited,,,INE388G01026,,False
@@ -2198,11 +2195,11 @@ TIRUPATIFL,Tirupati Forge Limited,,,INE319Y01024,,False
 TITAGARH,TITAGARH RAIL SYSTEMS LIMITED,,,INE615H01020,,False
 TITAN,Titan Company Limited,,,INE280A01028,,False
 TMB,Tamilnad Mercantile Bank Limited,,,INE668A01016,,False
+TMCINDIA,TMC Transformers (India) Limited,,,INE1EKW01013,,False
 TMCV,Tata Motors Limited,,,INE1TAE01010,,False
 TMPV,Tata Motors Passenger Vehicles Limited,,,INE155A01022,,False
 TNPETRO,Tamilnadu PetroProducts Limited,,,INE148A01019,,False
 TNPL,Tamil Nadu Newsprint & Papers Limited,,,INE107A01015,,False
-TOKYOPLAST,Tokyo Plast International Limited,,,INE932C01012,,False
 TOLINS,Tolins Tyres Limited,,,INE0RWQ01014,,False
 TONBO,Tonbo Imaging India Limited,,,INE0LDG01026,,False
 TORNTPHARM,Torrent Pharmaceuticals Limited,,,INE685A01028,,False
@@ -2216,6 +2213,7 @@ TRANSCOR,Transcorp International Limited,,,INE330E01023,,False
 TRANSPEK,Transpek Industry Limited,,,INE687A01016,,False
 TRANSRAILL,Transrail Lighting Limited,,,INE454P01035,,False
 TRAVELFOOD,Travel Food Services Limited,,,INE103V01028,,False
+TRAVELPLUS,Travelstack Tech Limited,,,INE077301021,,False
 TREEHOUSE,Tree House Education & Accessories Limited,,,INE040M01013,,False
 TREJHARA,TREJHARA SOLUTIONS LIMITED,,,INE00CA01015,,False
 TREL,Transindia Real Estate Limited,,,INE0O3901029,,False
@@ -2227,7 +2225,6 @@ TRITONV,Triton Valves Limited,,,INE440G01017,,False
 TRITURBINE,Triveni Turbine Limited,,,INE152M01016,,False
 TRIVENI,Triveni Engineering & Industries Limited,,,INE256C01024,,False
 TRIVENIPT,Triveni Power Transmission Limited,,,INE2WKE01011,,False
-TRU,TruCap Finance Limited,,,INE615R01029,,False
 TRUALT,TruAlt Bioenergy Limited,,,INE0MWH01014,,False
 TSFINV,TSF INVESTMENTS LIMITED,,,INE202Z01029,,False
 TTKHLTCARE,TTK Healthcare Limited,,,INE910C01018,,False
@@ -2246,6 +2243,7 @@ UBL,United Breweries Limited,,,INE686F01025,,False
 UCOBANK,UCO Bank,,,INE691A01018,,False
 UDS,Updater Services Limited,,,INE851I01011,,False
 UEL,Ujaas Energy Limited,,,INE899L01030,,False
+UFBL,United Foodbrands Limited,,,INE382M01027,,False
 UFLEX,UFLEX Limited,,,INE516A01017,,False
 UFO,UFO Moviez India Limited,,,INE527H01019,,False
 UGROCAP,Ugro Capital Limited,,,INE583D01011,,False
@@ -2266,6 +2264,7 @@ UNITDSPR,United Spirits Limited,,,INE854D01024,,False
 UNITECH,Unitech Limited,,,INE694A01020,,False
 UNITEDPOLY,United Polyfab Gujarat Limited,,,INE368U01029,,False
 UNITEDTEA,The United Nilgiri Tea Estates Company Limited,,,INE458F01011,,False
+UNIVASTU,Univastu India Limited,,,INE562X01013,,False
 UNIVCABLES,Universal Cables Limited,,,INE279A01012,,False
 UNOMINDA,UNO Minda Limited,,,INE405E01023,,False
 UPHOT,U P Hotels Limited,,,INE726E01014,,False
