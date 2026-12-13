@@ -2,6 +2,19 @@
   "jobs": [
     {
       "counters": {
+        "n_symbols": 219,
+        "source": "live"
+      },
+      "duration_s": 0.4,
+      "finished_at": "2026-12-13T16:31:27+00:00",
+      "job": "refresh_universe",
+      "n_errors": 0,
+      "run_id": null,
+      "started_at": "2026-12-13T16:31:26+00:00",
+      "status": "ok"
+    },
+    {
+      "counters": {
         "NIFTY200": 200,
         "NIFTY50": 50,
         "SMALLCAP250": 247
@@ -2116,20 +2129,6 @@
       "n_errors": 0,
       "run_id": null,
       "started_at": "2026-10-18T07:23:13+00:00",
-      "status": "ok"
-    },
-    {
-      "counters": {
-        "NIFTY200": 200,
-        "NIFTY50": 50,
-        "SMALLCAP250": 246
-      },
-      "duration_s": 0.8,
-      "finished_at": "2026-10-18T07:04:43+00:00",
-      "job": "refresh_index_membership",
-      "n_errors": 0,
-      "run_id": null,
-      "started_at": "2026-10-18T07:04:42+00:00",
       "status": "ok"
     },
     {

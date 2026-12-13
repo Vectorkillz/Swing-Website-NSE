@@ -1,0 +1,13 @@
+{
+  "counters": {
+    "n_symbols": 219,
+    "source": "live"
+  },
+  "duration_s": 0.4,
+  "errors": [],
+  "finished_at": "2026-12-13T16:31:27+00:00",
+  "job": "refresh_universe",
+  "n_errors": 0,
+  "started_at": "2026-12-13T16:31:26+00:00",
+  "status": "ok"
+}
