@@ -1,0 +1,15 @@
+{
+  "avg_volume": 853.0,
+  "debt_equity": 0.20291,
+  "eps_growth": null,
+  "fcf_positive": true,
+  "fetched_at": "2026-12-19T08:46:56+00:00",
+  "industry": "Real Estate - Development",
+  "market_cap_cr": 21.088632,
+  "name": "MPDL Limited",
+  "revenue_growth": 256.59999999999997,
+  "roe": -8.761,
+  "roe_source": "returnOnEquity",
+  "sector": "Real Estate",
+  "source": "yfinance.Ticker.info"
+}

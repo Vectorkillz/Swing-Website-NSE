@@ -1,0 +1,15 @@
+{
+  "avg_volume": 446293.0,
+  "debt_equity": 0.79227,
+  "eps_growth": null,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-19T08:47:17+00:00",
+  "industry": "Textile Manufacturing",
+  "market_cap_cr": 749.5702528,
+  "name": "Sonaselection India Limited",
+  "revenue_growth": null,
+  "roe": 11.51074646777367,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "sector": "Consumer Cyclical",
+  "source": "yfinance.Ticker.info"
+}

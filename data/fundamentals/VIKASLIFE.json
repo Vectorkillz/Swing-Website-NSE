@@ -1,15 +1,15 @@
 {
-  "avg_volume": 2221711.0,
+  "avg_volume": 2003860.0,
   "debt_equity": 0.19138000000000002,
   "eps_growth": null,
-  "fcf_positive": false,
-  "fetched_at": "2026-09-16T04:57:17+00:00",
+  "fcf_positive": null,
+  "fetched_at": "2026-12-19T08:47:28+00:00",
   "industry": "Farm Products",
-  "market_cap_cr": 222.9202432,
+  "market_cap_cr": 204.343552,
   "name": "Vikas Lifecare Limited",
-  "revenue_growth": 24.7,
-  "roe": 3.3869999999999996,
-  "roe_source": "returnOnEquity",
+  "revenue_growth": -9.8,
+  "roe": -16.850892653706282,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
   "sector": "Consumer Defensive",
   "source": "yfinance.Ticker.info"
 }

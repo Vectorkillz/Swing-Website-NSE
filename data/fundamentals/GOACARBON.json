@@ -1,15 +1,15 @@
 {
-  "avg_volume": 46943.0,
-  "debt_equity": 0.99272,
+  "avg_volume": 13845.0,
+  "debt_equity": 2.78641,
   "eps_growth": null,
-  "fcf_positive": null,
-  "fetched_at": "2026-09-15T14:14:53+00:00",
+  "fcf_positive": false,
+  "fetched_at": "2026-12-19T08:46:33+00:00",
   "industry": "Specialty Chemicals",
-  "market_cap_cr": 352.2239744,
+  "market_cap_cr": 334.9742592,
   "name": "Goa Carbon Limited",
-  "revenue_growth": -67.0,
-  "roe": -27.79171201887402,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 148.9,
+  "roe": -15.116999999999999,
+  "roe_source": "returnOnEquity",
   "sector": "Basic Materials",
   "source": "yfinance.Ticker.info"
 }

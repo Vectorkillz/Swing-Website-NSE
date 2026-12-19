@@ -1,0 +1,15 @@
+{
+  "avg_volume": 4062670.0,
+  "debt_equity": 0.54956,
+  "eps_growth": 153.8,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-19T08:47:18+00:00",
+  "industry": "Utilities - Regulated Gas",
+  "market_cap_cr": null,
+  "name": "STEAMHOUSE INDIA LIMITED",
+  "revenue_growth": 2.4,
+  "roe": null,
+  "roe_source": null,
+  "sector": "Utilities",
+  "source": "yfinance.Ticker.info"
+}

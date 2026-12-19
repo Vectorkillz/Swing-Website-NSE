@@ -1,0 +1,15 @@
+{
+  "avg_volume": 160324.0,
+  "debt_equity": null,
+  "eps_growth": null,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-19T08:47:00+00:00",
+  "industry": "Chemicals",
+  "market_cap_cr": 698.5572352,
+  "name": "OCCL Limited",
+  "revenue_growth": null,
+  "roe": null,
+  "roe_source": null,
+  "sector": "Basic Materials",
+  "source": "yfinance.Ticker.info"
+}

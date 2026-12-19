@@ -1,0 +1,15 @@
+{
+  "avg_volume": 10161.0,
+  "debt_equity": 0.09672,
+  "eps_growth": 76.5,
+  "fcf_positive": true,
+  "fetched_at": "2026-12-19T08:47:01+00:00",
+  "industry": "Textile Manufacturing",
+  "market_cap_cr": 689.6201728,
+  "name": "Orbit Exports Limited",
+  "revenue_growth": 42.4,
+  "roe": 15.851,
+  "roe_source": "returnOnEquity",
+  "sector": "Consumer Cyclical",
+  "source": "yfinance.Ticker.info"
+}

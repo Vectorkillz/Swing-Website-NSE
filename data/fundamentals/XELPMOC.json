@@ -1,15 +1,15 @@
 {
-  "avg_volume": 10915.0,
-  "debt_equity": 0.00922,
+  "avg_volume": 21453.0,
+  "debt_equity": 0.00063,
   "eps_growth": null,
-  "fcf_positive": null,
-  "fetched_at": "2026-09-16T04:59:00+00:00",
+  "fcf_positive": false,
+  "fetched_at": "2026-12-19T08:47:31+00:00",
   "industry": "Information Technology Services",
-  "market_cap_cr": 111.1674112,
+  "market_cap_cr": 112.0757632,
   "name": "Xelpmoc Design and Tech Limited",
-  "revenue_growth": 22.5,
-  "roe": -10.24465290030442,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 13.8,
+  "roe": -11.359999,
+  "roe_source": "returnOnEquity",
   "sector": "Technology",
   "source": "yfinance.Ticker.info"
 }

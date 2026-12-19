@@ -1,0 +1,15 @@
+{
+  "avg_volume": 12623.0,
+  "debt_equity": 0.01424,
+  "eps_growth": 8.1,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-19T08:46:38+00:00",
+  "industry": "Capital Markets",
+  "market_cap_cr": 46.8625504,
+  "name": "Hybrid Financial Services Limited",
+  "revenue_growth": 10.299999999999999,
+  "roe": 5.6539997,
+  "roe_source": "returnOnEquity",
+  "sector": "Financial Services",
+  "source": "yfinance.Ticker.info"
+}
