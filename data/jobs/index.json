@@ -2,18 +2,16 @@
   "jobs": [
     {
       "counters": {
-        "failed": 0,
-        "fetched": 122,
-        "shard": "0/20",
-        "skipped_fresh": 0,
-        "symbols": 122
+        "NIFTY200": 200,
+        "NIFTY50": 50,
+        "SMALLCAP250": 247
       },
-      "duration_s": 88.1,
-      "finished_at": "2026-12-19T08:47:32+00:00",
-      "job": "refresh_fundamentals",
+      "duration_s": 1.1,
+      "finished_at": "2026-12-20T07:44:55+00:00",
+      "job": "refresh_index_membership",
       "n_errors": 0,
       "run_id": null,
-      "started_at": "2026-12-19T08:46:04+00:00",
+      "started_at": "2026-12-20T07:44:54+00:00",
       "status": "ok"
     },
     {
