@@ -2,6 +2,55 @@
   "jobs": [
     {
       "counters": {
+        "banned": 2,
+        "below_min_score": 0,
+        "breadth_above_ema200": 585,
+        "breadth_above_ema50": 567,
+        "breadth_hh_hl": 650,
+        "breadth_median_from_52w_high": -30.0387,
+        "breadth_median_roc20": -2.7856,
+        "breadth_median_rsi14": 42.5466,
+        "breadth_n": 2153,
+        "breadth_near_52w_high": 123,
+        "breadth_near_52w_low": 387,
+        "breadth_roc20_positive": 754,
+        "breadth_rs_positive": 882,
+        "breadth_stage2": 522,
+        "breadth_stage4": 1368,
+        "breadth_vol_surge": 155,
+        "candidates_long": 5,
+        "candidates_short": 11,
+        "data_unavailable": 295,
+        "fundamentals_missing": 173,
+        "grade_a": 8,
+        "grade_ap": 5,
+        "grade_app": 0,
+        "grade_b": 0,
+        "grade_bp": 3,
+        "multibagger_strong": 133,
+        "multibagger_watch": 51,
+        "no_setup": 365,
+        "ranked_long": 5,
+        "ranked_short": 10,
+        "rejected_gate": 1597,
+        "scanned": 2448,
+        "swing_suitable": 827,
+        "universe": 2448,
+        "usable": 2153,
+        "warnings": [
+          "degraded:coverage 87.9% < 90%"
+        ]
+      },
+      "duration_s": 25.7,
+      "finished_at": "2026-12-23T17:53:37+00:00",
+      "job": "run_scan",
+      "n_errors": 0,
+      "run_id": "2026-12-23_v003_2cb61d84",
+      "started_at": "2026-12-23T17:53:11+00:00",
+      "status": "degraded"
+    },
+    {
+      "counters": {
         "banned": 1,
         "below_min_score": 0,
         "breadth_above_ema200": 583,
@@ -4077,19 +4126,6 @@
       "n_errors": 0,
       "run_id": "2026-09-11_v001_726fc0c0",
       "started_at": "2026-09-15T05:45:42+00:00",
-      "status": "ok"
-    },
-    {
-      "counters": {
-        "n_symbols": 211,
-        "source": "live"
-      },
-      "duration_s": 1.6,
-      "finished_at": "2026-09-12T06:50:14+00:00",
-      "job": "refresh_universe",
-      "n_errors": 0,
-      "run_id": null,
-      "started_at": "2026-09-12T06:50:13+00:00",
       "status": "ok"
     }
   ],

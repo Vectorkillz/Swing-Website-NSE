@@ -3,6 +3,17 @@
     {
       "config_version": "v003",
       "coverage_pct": 87.95,
+      "generated_at": "2026-12-23T17:53:37+00:00",
+      "n_longs": 5,
+      "n_shorts": 10,
+      "regime": "NEUTRAL",
+      "run_id": "2026-12-23_v003_2cb61d84",
+      "session_date": "2026-12-23",
+      "status": "degraded"
+    },
+    {
+      "config_version": "v003",
+      "coverage_pct": 87.95,
       "generated_at": "2026-12-22T18:03:57+00:00",
       "n_longs": 1,
       "n_shorts": 10,

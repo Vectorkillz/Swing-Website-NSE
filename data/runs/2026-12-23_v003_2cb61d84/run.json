@@ -1,0 +1,92 @@
+{
+  "ban_list": {
+    "as_of": "2026-12-24",
+    "available": true,
+    "fetch_status": "ok",
+    "live_error": null,
+    "n": 5,
+    "source": "live"
+  },
+  "cap_buckets": {
+    "largecap_min_cr": 100000.0,
+    "midcap_min_cr": 33000.0,
+    "smallcap_min_cr": 5000.0
+  },
+  "config_hash": "568e68318c881670cc030916a6edecb439ac2f5614835c5226e44f5bd66c3f97",
+  "config_version": "v003",
+  "counts": {
+    "banned": 2,
+    "below_min_score": 0,
+    "breadth_above_ema200": 585,
+    "breadth_above_ema50": 567,
+    "breadth_hh_hl": 650,
+    "breadth_median_from_52w_high": -30.0387,
+    "breadth_median_roc20": -2.7856,
+    "breadth_median_rsi14": 42.5466,
+    "breadth_n": 2153,
+    "breadth_near_52w_high": 123,
+    "breadth_near_52w_low": 387,
+    "breadth_roc20_positive": 754,
+    "breadth_rs_positive": 882,
+    "breadth_stage2": 522,
+    "breadth_stage4": 1368,
+    "breadth_vol_surge": 155,
+    "candidates_long": 5,
+    "candidates_short": 11,
+    "data_unavailable": 295,
+    "fundamentals_missing": 173,
+    "grade_a": 8,
+    "grade_ap": 5,
+    "grade_app": 0,
+    "grade_b": 0,
+    "grade_bp": 3,
+    "multibagger_strong": 133,
+    "multibagger_watch": 51,
+    "no_setup": 365,
+    "ranked_long": 5,
+    "ranked_short": 10,
+    "rejected_gate": 1597,
+    "scanned": 2448,
+    "swing_suitable": 827,
+    "universe": 2448,
+    "usable": 2153
+  },
+  "coverage_pct": 87.95,
+  "engine_version": "0.1.0",
+  "failures": [],
+  "generated_at": "2026-12-23T17:53:37+00:00",
+  "input_hash": "2cb61d8434dea9c4b3b577b123bfb2ab7c0e9280af7f953988f641f22e279e18",
+  "regime": {
+    "longs_allowed": true,
+    "nifty_close": 25526.0,
+    "nifty_ema_fast": 25655.140395,
+    "nifty_ema_slow": 25587.91589,
+    "reasons": [
+      "neither BULL nor BEAR conditions met"
+    ],
+    "regime": "NEUTRAL",
+    "roc_18m": 2.562664,
+    "roc_bars_used": 378,
+    "shorts_allowed": true,
+    "smallcap_close": 19832.5,
+    "smallcap_confirms": true,
+    "smallcap_ema_fast": 19779.232226,
+    "smallcap_ema_slow": 19668.181667,
+    "vix": 13.0725
+  },
+  "run_id": "2026-12-23_v003_2cb61d84",
+  "scan_performed": true,
+  "schema_version": 2,
+  "session_date": "2026-12-23",
+  "status": "degraded",
+  "universe": {
+    "age_days": 3,
+    "as_of": "2026-12-20",
+    "n_symbols": 2448,
+    "source": "combined",
+    "stale": false
+  },
+  "warnings": [
+    "degraded:coverage 87.9% < 90%"
+  ]
+}

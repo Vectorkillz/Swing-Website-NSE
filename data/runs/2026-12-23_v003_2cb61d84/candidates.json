@@ -1,0 +1,4010 @@
+{
+  "candidates": [
+    {
+      "bar_pattern": {
+        "bar_date": "2026-12-21",
+        "bar_idx": 741,
+        "kind": "IB",
+        "pattern_low": 569.25,
+        "trigger": 578.85
+      },
+      "cap_bucket": "small",
+      "close": 584.75,
+      "colour_change": true,
+      "context": {
+        "atr_pct": 3.968422,
+        "avg_volume_20": 410495.0,
+        "dist_ema20_pct": -0.06505,
+        "dist_ema50_pct": 1.305098,
+        "high_52w": 693.4,
+        "higher_highs_lows": false,
+        "low_52w": 307.05,
+        "pct_above_52w_low": 90.441296,
+        "pct_from_20d_high": -8.475505,
+        "pct_from_52w_high": -15.669166,
+        "roc_20": -5.769076,
+        "rsi14": 49.484374,
+        "vol_ratio_20": 0.794901
+      },
+      "fno_eligible": false,
+      "fundamentals": {
+        "avg_volume": 549175.0,
+        "debt_equity": 0.04281,
+        "eps_growth": 41.6,
+        "fcf_positive": null,
+        "fetched_at": "2026-10-24T07:43:20+00:00",
+        "industry": "Entertainment",
+        "market_cap_cr": 9350.347162,
+        "name": "Saregama India Limited",
+        "revenue_growth": 27.5,
+        "roe": 13.342461,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Communication Services",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "market_cap_cr",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 500.0,
+            "value": 9350.347162
+          },
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 300000.0,
+            "value": 549175.0
+          },
+          {
+            "field": "debt_equity",
+            "op": "<=",
+            "outcome": "pass",
+            "threshold": 2.5,
+            "value": 0.04281
+          },
+          {
+            "field": "roe",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 10.0,
+            "value": 13.342461
+          },
+          {
+            "field": "revenue_growth",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 8.0,
+            "value": 27.5
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A+",
+        "reasons": [
+          "raw score 92",
+          "regime alignment: partial",
+          "fundamentals data incomplete",
+          "-> A+"
+        ]
+      },
+      "indicators": {
+        "atr14": 23.205345,
+        "ema10": 576.649777,
+        "ema20": 585.130625,
+        "ema200": 505.932854,
+        "ema50": 577.216757,
+        "sma150": 520.044,
+        "vol20": 410495.0
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": {
+        "age_bars": 20,
+        "end_date": "2026-11-25",
+        "end_idx": 723,
+        "found": true,
+        "leg_high": 693.4,
+        "leg_mean_volume": 2175610.181818,
+        "max_daily_pct": 13.269299,
+        "move_pct": 27.396838,
+        "qualifies_by_daily": true,
+        "qualifies_by_move": true,
+        "rejected_reason": null,
+        "start_date": "2026-10-23",
+        "start_idx": 702
+      },
+      "market_cap_cr": 9350.347162,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": true,
+          "above_sma150": true,
+          "growth": true,
+          "near_52w_high": true,
+          "not_large_cap": true,
+          "rs_positive": false,
+          "sma150_above_ema200": true,
+          "stage2": true
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 6,
+        "technical_total": 7
+      },
+      "name": "Saregama India Limited",
+      "plan": {
+        "atr14": 23.205345,
+        "breakeven_trigger": 622.232475,
+        "entry": 585.9195,
+        "entry_max": 589.428,
+        "extended_target": 640.388963,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": 820.2873,
+        "notes": [],
+        "prev_bar_low": 558.0,
+        "r_value": 18.156488,
+        "reward_risk": 5.919675,
+        "risk_reference_price": 589.428,
+        "side": "long",
+        "stop": 571.271512,
+        "stop_candidates": {
+          "atr": 551.111482,
+          "pct": 571.271512,
+          "prev_low": 555.21
+        },
+        "stop_distance_pct": 2.5,
+        "stop_rule": "pct",
+        "target": 693.4,
+        "target_pct": 18.343902,
+        "target_rule": "structure",
+        "target_structure_level": 693.4,
+        "trail_weekly_ema": 553.828255,
+        "trail_weekly_ema_len": 20,
+        "trail_weekly_sma": 527.651667,
+        "trail_weekly_sma_len": 30,
+        "weekly_bars_available": 157
+      },
+      "rank": 1,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 2 uptrend (close > EMA200, EMA50 > EMA200) | Prior leg +27.4% (2026-10-23 to 2026-11-25) | Pullback 15.7% from leg high | Volume 18% of leg average | IB trigger at 578.85 | Colour change (green after two reds, above EMA50) | Revenue +27.5% YoY | EPS +41.6% YoY | ROE 13.3%",
+      "rs_vs_nifty": -4.633295,
+      "score": {
+        "band": "A",
+        "components": [
+          {
+            "detail": "Stage 2: close > EMA200 and EMA50 > EMA200",
+            "label": "Trend (Stage 2 / above EMA50)",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "trend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": "window move >= 20.0%",
+            "label": "Momentum leg",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "momentum",
+            "unit": "pct",
+            "value": 27.396838
+          },
+          {
+            "detail": "depth >15-20%",
+            "label": "VCP depth",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 7.0,
+            "rule_id": "vcp_depth",
+            "unit": "pct",
+            "value": 15.669166
+          },
+          {
+            "detail": "<35%",
+            "label": "Volume dry-up",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "volume_dry",
+            "unit": "pct of leg volume",
+            "value": 17.875362
+          },
+          {
+            "detail": "IB trigger",
+            "label": "Entry pattern (IB/MB)",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "entry_pattern",
+            "unit": "INR",
+            "value": 578.85
+          },
+          {
+            "detail": null,
+            "label": "Colour change",
+            "matched": true,
+            "max_points": 5.0,
+            "points": 5.0,
+            "rule_id": "colour_change",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": ">=20%",
+            "label": "Revenue growth",
+            "matched": true,
+            "max_points": 8.0,
+            "points": 8.0,
+            "rule_id": "revenue_growth",
+            "unit": "pct YoY",
+            "value": 27.5
+          },
+          {
+            "detail": ">=25%",
+            "label": "EPS growth",
+            "matched": true,
+            "max_points": 8.0,
+            "points": 8.0,
+            "rule_id": "eps_growth",
+            "unit": "pct YoY",
+            "value": 41.6
+          },
+          {
+            "detail": ">=10.0%",
+            "label": "Return on equity",
+            "matched": true,
+            "max_points": 7.0,
+            "points": 4.0,
+            "rule_id": "roe",
+            "unit": "pct",
+            "value": 13.342461
+          },
+          {
+            "detail": "missing",
+            "label": "Free cash flow positive",
+            "matched": false,
+            "max_points": 7.0,
+            "points": 0.0,
+            "rule_id": "fcf_positive",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": "weight 0 (disabled)",
+            "label": "Relative strength vs Nifty",
+            "matched": false,
+            "max_points": 0.0,
+            "points": 0.0,
+            "rule_id": "rs_vs_nifty",
+            "unit": "pct points",
+            "value": -4.633295
+          }
+        ],
+        "display": 92.0,
+        "max_possible": 105.0,
+        "normalised": 0.87619,
+        "raw": 92.0,
+        "side": "long"
+      },
+      "sector": "Communication Services",
+      "short_signals": null,
+      "side": "long",
+      "symbol": "SAREGAMA",
+      "vcp": {
+        "above_ema10": true,
+        "above_ema20": true,
+        "above_ema50": true,
+        "depth_ok": true,
+        "depth_pct": 15.669166,
+        "ema10": 576.649777,
+        "ema20": 585.130625,
+        "ema200": 505.932854,
+        "ema50": 577.216757,
+        "recent_mean_volume": 388898.2,
+        "stage2": true,
+        "valid": true,
+        "vol_dry_ok": true,
+        "vol_dry_pct": 17.875362
+      },
+      "warnings": []
+    },
+    {
+      "bar_pattern": {
+        "bar_date": "2026-12-18",
+        "bar_idx": 740,
+        "kind": "IB",
+        "pattern_low": 37.79,
+        "trigger": 39.63
+      },
+      "cap_bucket": "micro",
+      "close": 38.24,
+      "colour_change": false,
+      "context": {
+        "atr_pct": 6.921637,
+        "avg_volume_20": 19413469.4,
+        "dist_ema20_pct": 0.179871,
+        "dist_ema50_pct": 12.586589,
+        "high_52w": 48.98,
+        "higher_highs_lows": true,
+        "low_52w": 19.09,
+        "pct_above_52w_low": 100.314301,
+        "pct_from_20d_high": -21.927317,
+        "pct_from_52w_high": -21.927317,
+        "roc_20": -11.787774,
+        "rsi14": 53.030268,
+        "vol_ratio_20": 0.108344
+      },
+      "fno_eligible": false,
+      "fundamentals": {
+        "avg_volume": 1662424.0,
+        "debt_equity": 0.88318,
+        "eps_growth": 4950.0,
+        "fcf_positive": null,
+        "fetched_at": "2026-09-15T14:17:36+00:00",
+        "industry": "Packaged Foods",
+        "market_cap_cr": 1172.302029,
+        "name": "HMA Agro Industries Limited",
+        "revenue_growth": 86.1,
+        "roe": 22.681453,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Consumer Defensive",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "market_cap_cr",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 500.0,
+            "value": 1172.302029
+          },
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 300000.0,
+            "value": 1662424.0
+          },
+          {
+            "field": "debt_equity",
+            "op": "<=",
+            "outcome": "pass",
+            "threshold": 2.5,
+            "value": 0.88318
+          },
+          {
+            "field": "roe",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 10.0,
+            "value": 22.681453
+          },
+          {
+            "field": "revenue_growth",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 8.0,
+            "value": 86.1
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A+",
+        "reasons": [
+          "raw score 90",
+          "regime alignment: partial",
+          "fundamentals data incomplete",
+          "-> A+"
+        ]
+      },
+      "indicators": {
+        "atr14": 2.646834,
+        "ema10": 38.765486,
+        "ema20": 38.171341,
+        "ema200": 27.911656,
+        "ema50": 33.964969,
+        "sma150": 25.6298,
+        "vol20": 19413469.4
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": {
+        "age_bars": 19,
+        "end_date": "2026-11-26",
+        "end_idx": 724,
+        "found": true,
+        "leg_high": 47.0,
+        "leg_mean_volume": 18373163.409091,
+        "max_daily_pct": 18.047774,
+        "move_pct": 97.305389,
+        "qualifies_by_daily": true,
+        "qualifies_by_move": true,
+        "rejected_reason": null,
+        "start_date": "2026-10-26",
+        "start_idx": 703
+      },
+      "market_cap_cr": 1172.302029,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": true,
+          "above_sma150": true,
+          "growth": true,
+          "near_52w_high": true,
+          "not_large_cap": true,
+          "rs_positive": false,
+          "sma150_above_ema200": false,
+          "stage2": true
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 5,
+        "technical_total": 7
+      },
+      "name": "HMA Agro Industries Limited",
+      "plan": {
+        "atr14": 2.646834,
+        "breakeven_trigger": 40.691184,
+        "entry": 38.31648,
+        "entry_max": 38.54592,
+        "extended_target": 41.878536,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": 53.643072,
+        "notes": [],
+        "prev_bar_low": 37.11,
+        "r_value": 1.187352,
+        "reward_risk": 7.313349,
+        "risk_reference_price": 38.54592,
+        "side": "long",
+        "stop": 37.358568,
+        "stop_candidates": {
+          "atr": 34.346229,
+          "pct": 37.358568,
+          "prev_low": 36.92445
+        },
+        "stop_distance_pct": 2.5,
+        "stop_rule": "pct",
+        "target": 47.0,
+        "target_pct": 22.662625,
+        "target_rule": "structure",
+        "target_structure_level": 47.0,
+        "trail_weekly_ema": 30.934805,
+        "trail_weekly_ema_len": 20,
+        "trail_weekly_sma": 26.240333,
+        "trail_weekly_sma_len": 30,
+        "weekly_bars_available": 157
+      },
+      "rank": 2,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 2 uptrend (close > EMA200, EMA50 > EMA200) | Prior leg +97.3% (2026-10-26 to 2026-11-26) | Pullback 18.6% from leg high | Volume 17% of leg average | IB trigger at 39.63 | Revenue +86.1% YoY | EPS +4950.0% YoY | ROE 22.7%",
+      "rs_vs_nifty": -10.651993,
+      "score": {
+        "band": "A",
+        "components": [
+          {
+            "detail": "Stage 2: close > EMA200 and EMA50 > EMA200",
+            "label": "Trend (Stage 2 / above EMA50)",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "trend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": "window move >= 20.0%",
+            "label": "Momentum leg",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "momentum",
+            "unit": "pct",
+            "value": 97.305389
+          },
+          {
+            "detail": "depth >15-20%",
+            "label": "VCP depth",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 7.0,
+            "rule_id": "vcp_depth",
+            "unit": "pct",
+            "value": 18.638298
+          },
+          {
+            "detail": "<35%",
+            "label": "Volume dry-up",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "volume_dry",
+            "unit": "pct of leg volume",
+            "value": 17.281322
+          },
+          {
+            "detail": "IB trigger",
+            "label": "Entry pattern (IB/MB)",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "entry_pattern",
+            "unit": "INR",
+            "value": 39.63
+          },
+          {
+            "detail": null,
+            "label": "Colour change",
+            "matched": false,
+            "max_points": 5.0,
+            "points": 0.0,
+            "rule_id": "colour_change",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": ">=20%",
+            "label": "Revenue growth",
+            "matched": true,
+            "max_points": 8.0,
+            "points": 8.0,
+            "rule_id": "revenue_growth",
+            "unit": "pct YoY",
+            "value": 86.1
+          },
+          {
+            "detail": ">=25%",
+            "label": "EPS growth",
+            "matched": true,
+            "max_points": 8.0,
+            "points": 8.0,
+            "rule_id": "eps_growth",
+            "unit": "pct YoY",
+            "value": 4950.0
+          },
+          {
+            "detail": ">=20%",
+            "label": "Return on equity",
+            "matched": true,
+            "max_points": 7.0,
+            "points": 7.0,
+            "rule_id": "roe",
+            "unit": "pct",
+            "value": 22.681453
+          },
+          {
+            "detail": "missing",
+            "label": "Free cash flow positive",
+            "matched": false,
+            "max_points": 7.0,
+            "points": 0.0,
+            "rule_id": "fcf_positive",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": "weight 0 (disabled)",
+            "label": "Relative strength vs Nifty",
+            "matched": false,
+            "max_points": 0.0,
+            "points": 0.0,
+            "rule_id": "rs_vs_nifty",
+            "unit": "pct points",
+            "value": -10.651993
+          }
+        ],
+        "display": 90.0,
+        "max_possible": 105.0,
+        "normalised": 0.857143,
+        "raw": 90.0,
+        "side": "long"
+      },
+      "sector": "Consumer Defensive",
+      "short_signals": null,
+      "side": "long",
+      "symbol": "HMAAGRO",
+      "vcp": {
+        "above_ema10": false,
+        "above_ema20": true,
+        "above_ema50": true,
+        "depth_ok": true,
+        "depth_pct": 18.638298,
+        "ema10": 38.765486,
+        "ema20": 38.171341,
+        "ema200": 27.911656,
+        "ema50": 33.964969,
+        "recent_mean_volume": 3175125.5,
+        "stage2": true,
+        "valid": true,
+        "vol_dry_ok": true,
+        "vol_dry_pct": 17.281322
+      },
+      "warnings": []
+    },
+    {
+      "bar_pattern": {
+        "bar_date": "2026-12-23",
+        "bar_idx": 743,
+        "kind": "IB",
+        "pattern_low": 385.1,
+        "trigger": 412.0
+      },
+      "cap_bucket": "micro",
+      "close": 391.7,
+      "colour_change": false,
+      "context": {
+        "atr_pct": 5.694459,
+        "avg_volume_20": 690862.3,
+        "dist_ema20_pct": -0.519179,
+        "dist_ema50_pct": -2.882454,
+        "high_52w": 542.8,
+        "higher_highs_lows": false,
+        "low_52w": 234.0,
+        "pct_above_52w_low": 67.393162,
+        "pct_from_20d_high": -12.722816,
+        "pct_from_52w_high": -27.837141,
+        "roc_20": 20.85776,
+        "rsi14": 49.103791,
+        "vol_ratio_20": 0.023271
+      },
+      "fno_eligible": false,
+      "fundamentals": {
+        "avg_volume": 636944.0,
+        "debt_equity": 0.0037,
+        "eps_growth": 42.0,
+        "fcf_positive": true,
+        "fetched_at": "2026-10-24T07:42:44+00:00",
+        "industry": "Chemicals",
+        "market_cap_cr": 1329.649152,
+        "name": "Indo Borax & Chemicals Limited",
+        "revenue_growth": 25.2,
+        "roe": 13.925,
+        "roe_source": "returnOnEquity",
+        "sector": "Basic Materials",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "market_cap_cr",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 500.0,
+            "value": 1329.649152
+          },
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 300000.0,
+            "value": 636944.0
+          },
+          {
+            "field": "debt_equity",
+            "op": "<=",
+            "outcome": "pass",
+            "threshold": 2.5,
+            "value": 0.0037
+          },
+          {
+            "field": "roe",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 10.0,
+            "value": 13.925
+          },
+          {
+            "field": "revenue_growth",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 8.0,
+            "value": 25.2
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": false,
+        "grade": "A+",
+        "reasons": [
+          "raw score 86",
+          "regime alignment: partial",
+          "fundamentals not top-tier",
+          "-> A+"
+        ]
+      },
+      "indicators": {
+        "atr14": 22.305196,
+        "ema10": 396.929207,
+        "ema20": 393.744237,
+        "ema200": 381.651193,
+        "ema50": 403.325676,
+        "sma150": 419.832667,
+        "vol20": 690862.3
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": {
+        "age_bars": 0,
+        "end_date": "2026-12-23",
+        "end_idx": 743,
+        "found": true,
+        "leg_high": 448.8,
+        "leg_mean_volume": 634051.954545,
+        "max_daily_pct": 19.634018,
+        "move_pct": 13.81665,
+        "qualifies_by_daily": true,
+        "qualifies_by_move": false,
+        "rejected_reason": null,
+        "start_date": "2026-11-23",
+        "start_idx": 722
+      },
+      "market_cap_cr": 1329.649152,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": true,
+          "above_sma150": false,
+          "growth": true,
+          "near_52w_high": false,
+          "not_large_cap": true,
+          "rs_positive": true,
+          "sma150_above_ema200": true,
+          "stage2": true
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 5,
+        "technical_total": 7
+      },
+      "name": "Indo Borax & Chemicals Limited",
+      "plan": {
+        "atr14": 22.305196,
+        "breakeven_trigger": 415.8016,
+        "entry": 392.4834,
+        "entry_max": 394.8336,
+        "extended_target": 427.4607,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": 549.47676,
+        "notes": [],
+        "prev_bar_low": 385.1,
+        "r_value": 11.6591,
+        "reward_risk": 4.83027,
+        "risk_reference_price": 394.8336,
+        "side": "long",
+        "stop": 383.1745,
+        "stop_candidates": {
+          "atr": 359.025605,
+          "pct": 382.671315,
+          "prev_low": 383.1745
+        },
+        "stop_distance_pct": 2.371795,
+        "stop_rule": "prev_low",
+        "target": 448.8,
+        "target_pct": 14.348785,
+        "target_rule": "structure",
+        "target_structure_level": 448.8,
+        "trail_weekly_ema": 402.8758,
+        "trail_weekly_ema_len": 20,
+        "trail_weekly_sma": 421.11,
+        "trail_weekly_sma_len": 30,
+        "weekly_bars_available": 157
+      },
+      "rank": 3,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 2 uptrend (close > EMA200, EMA50 > EMA200) | Prior leg +13.8% (2026-11-23 to 2026-12-23) | Pullback 12.7% from leg high | Volume 50% of leg average | IB trigger at 412.00 | Revenue +25.2% YoY | EPS +42.0% YoY | ROE 13.9% | FCF positive",
+      "rs_vs_nifty": 21.99354,
+      "score": {
+        "band": "A",
+        "components": [
+          {
+            "detail": "Stage 2: close > EMA200 and EMA50 > EMA200",
+            "label": "Trend (Stage 2 / above EMA50)",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "trend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": "single-day move >= 6.5%",
+            "label": "Momentum leg",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 12.0,
+            "rule_id": "momentum",
+            "unit": "pct",
+            "value": 19.634018
+          },
+          {
+            "detail": "depth 8-15%",
+            "label": "VCP depth",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "vcp_depth",
+            "unit": "pct",
+            "value": 12.722816
+          },
+          {
+            "detail": "<50%",
+            "label": "Volume dry-up",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 7.0,
+            "rule_id": "volume_dry",
+            "unit": "pct of leg volume",
+            "value": 49.750071
+          },
+          {
+            "detail": "IB trigger",
+            "label": "Entry pattern (IB/MB)",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "entry_pattern",
+            "unit": "INR",
+            "value": 412.0
+          },
+          {
+            "detail": null,
+            "label": "Colour change",
+            "matched": false,
+            "max_points": 5.0,
+            "points": 0.0,
+            "rule_id": "colour_change",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": ">=20%",
+            "label": "Revenue growth",
+            "matched": true,
+            "max_points": 8.0,
+            "points": 8.0,
+            "rule_id": "revenue_growth",
+            "unit": "pct YoY",
+            "value": 25.2
+          },
+          {
+            "detail": ">=25%",
+            "label": "EPS growth",
+            "matched": true,
+            "max_points": 8.0,
+            "points": 8.0,
+            "rule_id": "eps_growth",
+            "unit": "pct YoY",
+            "value": 42.0
+          },
+          {
+            "detail": ">=10.0%",
+            "label": "Return on equity",
+            "matched": true,
+            "max_points": 7.0,
+            "points": 4.0,
+            "rule_id": "roe",
+            "unit": "pct",
+            "value": 13.925
+          },
+          {
+            "detail": null,
+            "label": "Free cash flow positive",
+            "matched": true,
+            "max_points": 7.0,
+            "points": 7.0,
+            "rule_id": "fcf_positive",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": "weight 0 (disabled)",
+            "label": "Relative strength vs Nifty",
+            "matched": false,
+            "max_points": 0.0,
+            "points": 0.0,
+            "rule_id": "rs_vs_nifty",
+            "unit": "pct points",
+            "value": 21.99354
+          }
+        ],
+        "display": 86.0,
+        "max_possible": 105.0,
+        "normalised": 0.819048,
+        "raw": 86.0,
+        "side": "long"
+      },
+      "sector": "Basic Materials",
+      "short_signals": null,
+      "side": "long",
+      "symbol": "INDOBORAX",
+      "vcp": {
+        "above_ema10": false,
+        "above_ema20": true,
+        "above_ema50": false,
+        "depth_ok": true,
+        "depth_pct": 12.722816,
+        "ema10": 396.929207,
+        "ema20": 393.744237,
+        "ema200": 381.651193,
+        "ema50": 403.325676,
+        "recent_mean_volume": 315441.3,
+        "stage2": true,
+        "valid": true,
+        "vol_dry_ok": true,
+        "vol_dry_pct": 49.750071
+      },
+      "warnings": []
+    },
+    {
+      "bar_pattern": {
+        "bar_date": null,
+        "bar_idx": null,
+        "kind": null,
+        "pattern_low": null,
+        "trigger": null
+      },
+      "cap_bucket": "small",
+      "close": 635.15,
+      "colour_change": false,
+      "context": {
+        "atr_pct": 4.856846,
+        "avg_volume_20": 3035724.7,
+        "dist_ema20_pct": -0.653692,
+        "dist_ema50_pct": -3.909352,
+        "high_52w": 856.1,
+        "higher_highs_lows": false,
+        "low_52w": 301.2,
+        "pct_above_52w_low": 110.873174,
+        "pct_from_20d_high": -10.333874,
+        "pct_from_52w_high": -25.808901,
+        "roc_20": 8.19351,
+        "rsi14": 47.329337,
+        "vol_ratio_20": 0.658023
+      },
+      "fno_eligible": false,
+      "fundamentals": {
+        "avg_volume": 2554895.0,
+        "debt_equity": 0.01689,
+        "eps_growth": 72.0,
+        "fcf_positive": null,
+        "fetched_at": "2026-09-15T14:43:24+00:00",
+        "industry": "Specialty Industrial Machinery",
+        "market_cap_cr": 22668.745114,
+        "name": "TD Power Systems Limited",
+        "revenue_growth": 72.1,
+        "roe": 25.655995,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Industrials",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "market_cap_cr",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 500.0,
+            "value": 22668.745114
+          },
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 300000.0,
+            "value": 2554895.0
+          },
+          {
+            "field": "debt_equity",
+            "op": "<=",
+            "outcome": "pass",
+            "threshold": 2.5,
+            "value": 0.01689
+          },
+          {
+            "field": "roe",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 10.0,
+            "value": 25.655995
+          },
+          {
+            "field": "revenue_growth",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 8.0,
+            "value": 72.1
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A+",
+        "reasons": [
+          "raw score 75",
+          "regime alignment: partial",
+          "fundamentals data incomplete",
+          "-> A+"
+        ]
+      },
+      "indicators": {
+        "atr14": 30.848259,
+        "ema10": 630.865157,
+        "ema20": 639.329242,
+        "ema200": 614.061689,
+        "ema50": 660.99044,
+        "sma150": 668.186667,
+        "vol20": 3035724.7
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": {
+        "age_bars": 10,
+        "end_date": "2026-12-09",
+        "end_idx": 734,
+        "found": true,
+        "leg_high": 708.35,
+        "leg_mean_volume": 8003111.363636,
+        "max_daily_pct": 6.691157,
+        "move_pct": 18.430182,
+        "qualifies_by_daily": true,
+        "qualifies_by_move": false,
+        "rejected_reason": null,
+        "start_date": "2026-11-06",
+        "start_idx": 713
+      },
+      "market_cap_cr": 22668.745114,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": true,
+          "above_sma150": false,
+          "growth": true,
+          "near_52w_high": false,
+          "not_large_cap": true,
+          "rs_positive": true,
+          "sma150_above_ema200": true,
+          "stage2": true
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 5,
+        "technical_total": 7
+      },
+      "name": "TD Power Systems Limited",
+      "plan": {
+        "atr14": 30.848259,
+        "breakeven_trigger": 675.863115,
+        "entry": 636.4203,
+        "entry_max": 640.2312,
+        "extended_target": 695.584522,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": 890.98842,
+        "notes": [],
+        "prev_bar_low": 600.65,
+        "r_value": 19.721407,
+        "reward_risk": 3.64729,
+        "risk_reference_price": 640.2312,
+        "side": "long",
+        "stop": 620.509793,
+        "stop_candidates": {
+          "atr": 590.147911,
+          "pct": 620.509793,
+          "prev_low": 597.64675
+        },
+        "stop_distance_pct": 2.5,
+        "stop_rule": "pct",
+        "target": 708.35,
+        "target_pct": 11.302232,
+        "target_rule": "structure",
+        "target_structure_level": 708.35,
+        "trail_weekly_ema": 658.391238,
+        "trail_weekly_ema_len": 20,
+        "trail_weekly_sma": 666.805,
+        "trail_weekly_sma_len": 30,
+        "weekly_bars_available": 157
+      },
+      "rank": 4,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 2 uptrend (close > EMA200, EMA50 > EMA200) | Prior leg +18.4% (2026-11-06 to 2026-12-09) | Pullback 10.3% from leg high | Volume 32% of leg average | Revenue +72.1% YoY | EPS +72.0% YoY | ROE 25.7%",
+      "rs_vs_nifty": 9.32929,
+      "score": {
+        "band": "B",
+        "components": [
+          {
+            "detail": "Stage 2: close > EMA200 and EMA50 > EMA200",
+            "label": "Trend (Stage 2 / above EMA50)",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "trend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": "single-day move >= 6.5%",
+            "label": "Momentum leg",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 12.0,
+            "rule_id": "momentum",
+            "unit": "pct",
+            "value": 6.691157
+          },
+          {
+            "detail": "depth 8-15%",
+            "label": "VCP depth",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "vcp_depth",
+            "unit": "pct",
+            "value": 10.333874
+          },
+          {
+            "detail": "<35%",
+            "label": "Volume dry-up",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "volume_dry",
+            "unit": "pct of leg volume",
+            "value": 32.265478
+          },
+          {
+            "detail": null,
+            "label": "Entry pattern (IB/MB)",
+            "matched": false,
+            "max_points": 10.0,
+            "points": 0.0,
+            "rule_id": "entry_pattern",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Colour change",
+            "matched": false,
+            "max_points": 5.0,
+            "points": 0.0,
+            "rule_id": "colour_change",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": ">=20%",
+            "label": "Revenue growth",
+            "matched": true,
+            "max_points": 8.0,
+            "points": 8.0,
+            "rule_id": "revenue_growth",
+            "unit": "pct YoY",
+            "value": 72.1
+          },
+          {
+            "detail": ">=25%",
+            "label": "EPS growth",
+            "matched": true,
+            "max_points": 8.0,
+            "points": 8.0,
+            "rule_id": "eps_growth",
+            "unit": "pct YoY",
+            "value": 72.0
+          },
+          {
+            "detail": ">=20%",
+            "label": "Return on equity",
+            "matched": true,
+            "max_points": 7.0,
+            "points": 7.0,
+            "rule_id": "roe",
+            "unit": "pct",
+            "value": 25.655995
+          },
+          {
+            "detail": "missing",
+            "label": "Free cash flow positive",
+            "matched": false,
+            "max_points": 7.0,
+            "points": 0.0,
+            "rule_id": "fcf_positive",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": "weight 0 (disabled)",
+            "label": "Relative strength vs Nifty",
+            "matched": false,
+            "max_points": 0.0,
+            "points": 0.0,
+            "rule_id": "rs_vs_nifty",
+            "unit": "pct points",
+            "value": 9.32929
+          }
+        ],
+        "display": 75.0,
+        "max_possible": 105.0,
+        "normalised": 0.714286,
+        "raw": 75.0,
+        "side": "long"
+      },
+      "sector": "Industrials",
+      "short_signals": null,
+      "side": "long",
+      "symbol": "TDPOWERSYS",
+      "vcp": {
+        "above_ema10": true,
+        "above_ema20": true,
+        "above_ema50": false,
+        "depth_ok": true,
+        "depth_pct": 10.333874,
+        "ema10": 630.865157,
+        "ema20": 639.329242,
+        "ema200": 614.061689,
+        "ema50": 660.99044,
+        "recent_mean_volume": 2582242.1,
+        "stage2": true,
+        "valid": true,
+        "vol_dry_ok": true,
+        "vol_dry_pct": 32.265478
+      },
+      "warnings": []
+    },
+    {
+      "bar_pattern": {
+        "bar_date": null,
+        "bar_idx": null,
+        "kind": null,
+        "pattern_low": null,
+        "trigger": null
+      },
+      "cap_bucket": "small",
+      "close": 502.1,
+      "colour_change": false,
+      "context": {
+        "atr_pct": 4.886323,
+        "avg_volume_20": 1374813.75,
+        "dist_ema20_pct": 2.790211,
+        "dist_ema50_pct": 1.684899,
+        "high_52w": 613.7,
+        "higher_highs_lows": false,
+        "low_52w": 158.0,
+        "pct_above_52w_low": 217.78481,
+        "pct_from_20d_high": -5.797373,
+        "pct_from_52w_high": -18.184781,
+        "roc_20": 7.068984,
+        "rsi14": 55.108564,
+        "vol_ratio_20": 2.816283
+      },
+      "fno_eligible": false,
+      "fundamentals": {
+        "avg_volume": 1594255.0,
+        "debt_equity": 0.01988,
+        "eps_growth": 158.2,
+        "fcf_positive": null,
+        "fetched_at": "2026-09-15T13:58:50+00:00",
+        "industry": "Metal Fabrication",
+        "market_cap_cr": 6717.109862,
+        "name": "Aeroflex Industries Limited",
+        "revenue_growth": 72.4,
+        "roe": 15.013751,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Industrials",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "market_cap_cr",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 500.0,
+            "value": 6717.109862
+          },
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 300000.0,
+            "value": 1594255.0
+          },
+          {
+            "field": "debt_equity",
+            "op": "<=",
+            "outcome": "pass",
+            "threshold": 2.5,
+            "value": 0.01988
+          },
+          {
+            "field": "roe",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 10.0,
+            "value": 15.013751
+          },
+          {
+            "field": "revenue_growth",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 8.0,
+            "value": 72.4
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A",
+        "reasons": [
+          "raw score 69",
+          "regime alignment: partial",
+          "fundamentals data incomplete",
+          "-> A"
+        ]
+      },
+      "indicators": {
+        "atr14": 24.534229,
+        "ema10": 489.913628,
+        "ema20": 488.47064,
+        "ema200": 433.154007,
+        "ema50": 493.780299,
+        "sma150": 481.352667,
+        "vol20": 1374813.75
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": {
+        "age_bars": 19,
+        "end_date": "2026-11-26",
+        "end_idx": 725,
+        "found": true,
+        "leg_high": 584.95,
+        "leg_mean_volume": 4544408.181818,
+        "max_daily_pct": 10.65158,
+        "move_pct": 8.210881,
+        "qualifies_by_daily": true,
+        "qualifies_by_move": false,
+        "rejected_reason": null,
+        "start_date": "2026-10-26",
+        "start_idx": 704
+      },
+      "market_cap_cr": 6717.109862,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": true,
+          "above_sma150": true,
+          "growth": true,
+          "near_52w_high": true,
+          "not_large_cap": true,
+          "rs_positive": true,
+          "sma150_above_ema200": true,
+          "stage2": true
+        },
+        "growth_met": true,
+        "level": "strong",
+        "technical_met": 7,
+        "technical_total": 7
+      },
+      "name": "Aeroflex Industries Limited",
+      "plan": {
+        "atr14": 24.534229,
+        "breakeven_trigger": 534.28461,
+        "entry": 503.1042,
+        "entry_max": 506.1168,
+        "extended_target": 549.874815,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": 704.34588,
+        "notes": [],
+        "prev_bar_low": 487.0,
+        "r_value": 15.590205,
+        "reward_risk": 5.249822,
+        "risk_reference_price": 506.1168,
+        "side": "long",
+        "stop": 490.526595,
+        "stop_candidates": {
+          "atr": 466.302856,
+          "pct": 490.526595,
+          "prev_low": 484.565
+        },
+        "stop_distance_pct": 2.5,
+        "stop_rule": "pct",
+        "target": 584.95,
+        "target_pct": 16.268161,
+        "target_rule": "structure",
+        "target_structure_level": 584.95,
+        "trail_weekly_ema": 484.677204,
+        "trail_weekly_ema_len": 20,
+        "trail_weekly_sma": 484.293333,
+        "trail_weekly_sma_len": 30,
+        "weekly_bars_available": 157
+      },
+      "rank": 5,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 2 uptrend (close > EMA200, EMA50 > EMA200) | Prior leg +8.2% (2026-10-26 to 2026-11-26) | Pullback 14.2% from leg high | Volume 36% of leg average | Revenue +72.4% YoY | EPS +158.2% YoY | ROE 15.0%",
+      "rs_vs_nifty": 8.204764,
+      "score": {
+        "band": "C",
+        "components": [
+          {
+            "detail": "Stage 2: close > EMA200 and EMA50 > EMA200",
+            "label": "Trend (Stage 2 / above EMA50)",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "trend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": "single-day move >= 6.5%",
+            "label": "Momentum leg",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 12.0,
+            "rule_id": "momentum",
+            "unit": "pct",
+            "value": 10.65158
+          },
+          {
+            "detail": "depth 8-15%",
+            "label": "VCP depth",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "vcp_depth",
+            "unit": "pct",
+            "value": 14.163604
+          },
+          {
+            "detail": "<50%",
+            "label": "Volume dry-up",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 7.0,
+            "rule_id": "volume_dry",
+            "unit": "pct of leg volume",
+            "value": 36.225758
+          },
+          {
+            "detail": null,
+            "label": "Entry pattern (IB/MB)",
+            "matched": false,
+            "max_points": 10.0,
+            "points": 0.0,
+            "rule_id": "entry_pattern",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Colour change",
+            "matched": false,
+            "max_points": 5.0,
+            "points": 0.0,
+            "rule_id": "colour_change",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": ">=20%",
+            "label": "Revenue growth",
+            "matched": true,
+            "max_points": 8.0,
+            "points": 8.0,
+            "rule_id": "revenue_growth",
+            "unit": "pct YoY",
+            "value": 72.4
+          },
+          {
+            "detail": ">=25%",
+            "label": "EPS growth",
+            "matched": true,
+            "max_points": 8.0,
+            "points": 8.0,
+            "rule_id": "eps_growth",
+            "unit": "pct YoY",
+            "value": 158.2
+          },
+          {
+            "detail": ">=10.0%",
+            "label": "Return on equity",
+            "matched": true,
+            "max_points": 7.0,
+            "points": 4.0,
+            "rule_id": "roe",
+            "unit": "pct",
+            "value": 15.013751
+          },
+          {
+            "detail": "missing",
+            "label": "Free cash flow positive",
+            "matched": false,
+            "max_points": 7.0,
+            "points": 0.0,
+            "rule_id": "fcf_positive",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": "weight 0 (disabled)",
+            "label": "Relative strength vs Nifty",
+            "matched": false,
+            "max_points": 0.0,
+            "points": 0.0,
+            "rule_id": "rs_vs_nifty",
+            "unit": "pct points",
+            "value": 8.204764
+          }
+        ],
+        "display": 69.0,
+        "max_possible": 105.0,
+        "normalised": 0.657143,
+        "raw": 69.0,
+        "side": "long"
+      },
+      "sector": "Industrials",
+      "short_signals": null,
+      "side": "long",
+      "symbol": "AEROFLEX",
+      "vcp": {
+        "above_ema10": true,
+        "above_ema20": true,
+        "above_ema50": true,
+        "depth_ok": true,
+        "depth_pct": 14.163604,
+        "ema10": 489.913628,
+        "ema20": 488.47064,
+        "ema200": 433.154007,
+        "ema50": 493.780299,
+        "recent_mean_volume": 1646246.3,
+        "stage2": true,
+        "valid": true,
+        "vol_dry_ok": true,
+        "vol_dry_pct": 36.225758
+      },
+      "warnings": []
+    },
+    {
+      "bar_pattern": null,
+      "cap_bucket": "small",
+      "close": 42.67,
+      "colour_change": null,
+      "context": {
+        "atr_pct": 2.85374,
+        "avg_volume_20": 19268500.2,
+        "dist_ema20_pct": -3.479432,
+        "dist_ema50_pct": -3.885015,
+        "high_52w": 54.3,
+        "higher_highs_lows": true,
+        "low_52w": 35.83,
+        "pct_above_52w_low": 19.090148,
+        "pct_from_20d_high": -9.902872,
+        "pct_from_52w_high": -21.418048,
+        "roc_20": -6.976237,
+        "rsi14": 38.892672,
+        "vol_ratio_20": 0.7398
+      },
+      "fno_eligible": true,
+      "fundamentals": {
+        "avg_volume": 21823184.0,
+        "debt_equity": 0.11497,
+        "eps_growth": 43.8,
+        "fcf_positive": null,
+        "fetched_at": "2026-10-17T07:17:49+00:00",
+        "industry": "Health Information Services",
+        "market_cap_cr": 21206.419046,
+        "name": "Sagility Limited",
+        "revenue_growth": 27.6,
+        "roe": 10.106897,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Healthcare",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 150000.0,
+            "value": 21823184.0
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A+",
+        "reasons": [
+          "raw score 80",
+          "regime alignment: partial",
+          "-> A+"
+        ]
+      },
+      "indicators": {
+        "atr14": 1.217691,
+        "ema10": 43.69884,
+        "ema20": 44.208194,
+        "ema200": 43.9964,
+        "ema50": 44.394743,
+        "sma150": 43.263267,
+        "vol20": 19268500.2
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": null,
+      "market_cap_cr": 21206.419046,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": false,
+          "above_sma150": false,
+          "growth": true,
+          "near_52w_high": true,
+          "not_large_cap": true,
+          "rs_positive": false,
+          "sma150_above_ema200": false,
+          "stage2": false
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 2,
+        "technical_total": 7
+      },
+      "name": "SAGILITY LIMITED",
+      "plan": {
+        "atr14": 1.217691,
+        "breakeven_trigger": null,
+        "entry": 42.58466,
+        "entry_max": null,
+        "extended_target": 39.12839,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": null,
+        "notes": [
+          "recent low inside 1R; target set at 2R"
+        ],
+        "prev_bar_low": null,
+        "r_value": 1.15209,
+        "reward_risk": 2.0,
+        "risk_reference_price": 42.58466,
+        "side": "short",
+        "stop": 43.73675,
+        "stop_candidates": {
+          "atr": 44.411196,
+          "pct": 43.73675
+        },
+        "stop_distance_pct": 2.705411,
+        "stop_rule": "pct",
+        "target": 40.28048,
+        "target_pct": -5.410822,
+        "target_rule": "min_rr",
+        "target_structure_level": 42.28,
+        "trail_weekly_ema": null,
+        "trail_weekly_ema_len": null,
+        "trail_weekly_sma": null,
+        "trail_weekly_sma_len": null,
+        "weekly_bars_available": null
+      },
+      "rank": 1,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 4 (close < EMA50 and < EMA200) | Double top structure | Weak bounce (ratio -1.37) | Low volume on bounce | Red confirmation candle",
+      "rs_vs_nifty": -5.840457,
+      "score": {
+        "band": "B",
+        "components": [
+          {
+            "detail": null,
+            "label": "Stage 4 (close < EMA50 and < EMA200)",
+            "matched": true,
+            "max_points": 25.0,
+            "points": 25.0,
+            "rule_id": "stage4",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Lower highs and lower lows (20 bars)",
+            "matched": false,
+            "max_points": 20.0,
+            "points": 0.0,
+            "rule_id": "downtrend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Double top within tolerance",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "double_top",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Weak bounce",
+            "matched": true,
+            "max_points": 15.0,
+            "points": 15.0,
+            "rule_id": "weak_bounce",
+            "unit": "ratio",
+            "value": -1.370629
+          },
+          {
+            "detail": null,
+            "label": "Low-volume bounce",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "low_vol_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Red confirmation candle",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "red_confirm",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "display": 80.0,
+        "max_possible": 100.0,
+        "normalised": 0.8,
+        "raw": 80.0,
+        "side": "short"
+      },
+      "sector": "Healthcare",
+      "short_signals": {
+        "bounce_ratio": -1.370629,
+        "double_top": true,
+        "double_top_peak1": 46.79,
+        "double_top_peak2": 47.36,
+        "downtrend": false,
+        "ema200": 43.9964,
+        "ema50": 44.394743,
+        "low_vol_bounce": true,
+        "recent_mean_volume": 15346012.4,
+        "red_confirm": true,
+        "stage4": true,
+        "vol20": 19268500.2,
+        "weak_bounce": true,
+        "weak_bounce_method": "single_bar_high"
+      },
+      "side": "short",
+      "symbol": "SAGILITY",
+      "vcp": null,
+      "warnings": []
+    },
+    {
+      "bar_pattern": null,
+      "cap_bucket": "large",
+      "close": 2260.0,
+      "colour_change": null,
+      "context": {
+        "atr_pct": 3.099933,
+        "avg_volume_20": 5667546.95,
+        "dist_ema20_pct": -8.232457,
+        "dist_ema50_pct": -12.773489,
+        "high_52w": 3245.0,
+        "higher_highs_lows": false,
+        "low_52w": 1753.0,
+        "pct_above_52w_low": 28.921848,
+        "pct_from_20d_high": -17.310017,
+        "pct_from_52w_high": -30.354391,
+        "roc_20": -15.308226,
+        "rsi14": 16.682783,
+        "vol_ratio_20": 0.268031
+      },
+      "fno_eligible": true,
+      "fundamentals": {
+        "avg_volume": 1772359.0,
+        "debt_equity": 1.1956,
+        "eps_growth": null,
+        "fcf_positive": null,
+        "fetched_at": "2026-09-15T05:48:22+00:00",
+        "industry": "Thermal Coal",
+        "market_cap_cr": 427190.858547,
+        "name": "Adani Enterprises Limited",
+        "revenue_growth": 49.9,
+        "roe": 8.48333,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Energy",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 150000.0,
+            "value": 1772359.0
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A",
+        "reasons": [
+          "raw score 70",
+          "regime alignment: partial",
+          "-> A"
+        ]
+      },
+      "indicators": {
+        "atr14": 70.058476,
+        "ema10": 2377.459037,
+        "ema20": 2462.74438,
+        "ema200": 2673.631603,
+        "ema50": 2590.9554,
+        "sma150": 2862.697999,
+        "vol20": 5667546.95
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": null,
+      "market_cap_cr": 427190.858547,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": false,
+          "above_sma150": false,
+          "growth": true,
+          "near_52w_high": false,
+          "not_large_cap": false,
+          "rs_positive": false,
+          "sma150_above_ema200": true,
+          "stage2": false
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 1,
+        "technical_total": 7
+      },
+      "name": "ADANI ENTERPRISES LIMITED",
+      "plan": {
+        "atr14": 70.058476,
+        "breakeven_trigger": null,
+        "entry": 2255.48,
+        "entry_max": null,
+        "extended_target": 2072.42,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": null,
+        "notes": [],
+        "prev_bar_low": null,
+        "r_value": 61.02,
+        "reward_risk": 1.400852,
+        "risk_reference_price": 2255.48,
+        "side": "short",
+        "stop": 2316.5,
+        "stop_candidates": {
+          "atr": 2360.567714,
+          "pct": 2316.5
+        },
+        "stop_distance_pct": 2.705411,
+        "stop_rule": "pct",
+        "target": 2170.0,
+        "target_pct": -3.789881,
+        "target_rule": "structure",
+        "target_structure_level": 2170.0,
+        "trail_weekly_ema": null,
+        "trail_weekly_ema_len": null,
+        "trail_weekly_sma": null,
+        "trail_weekly_sma_len": null,
+        "weekly_bars_available": null
+      },
+      "rank": 2,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 4 (close < EMA50 and < EMA200) | Double top structure | Weak bounce (ratio -30.45) | Red confirmation candle",
+      "rs_vs_nifty": -14.172445,
+      "score": {
+        "band": "B",
+        "components": [
+          {
+            "detail": null,
+            "label": "Stage 4 (close < EMA50 and < EMA200)",
+            "matched": true,
+            "max_points": 25.0,
+            "points": 25.0,
+            "rule_id": "stage4",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Lower highs and lower lows (20 bars)",
+            "matched": false,
+            "max_points": 20.0,
+            "points": 0.0,
+            "rule_id": "downtrend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Double top within tolerance",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "double_top",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Weak bounce",
+            "matched": true,
+            "max_points": 15.0,
+            "points": 15.0,
+            "rule_id": "weak_bounce",
+            "unit": "ratio",
+            "value": -30.445783
+          },
+          {
+            "detail": null,
+            "label": "Low-volume bounce",
+            "matched": false,
+            "max_points": 10.0,
+            "points": 0.0,
+            "rule_id": "low_vol_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Red confirmation candle",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "red_confirm",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "display": 70.0,
+        "max_possible": 100.0,
+        "normalised": 0.7,
+        "raw": 70.0,
+        "side": "short"
+      },
+      "sector": "Energy",
+      "short_signals": {
+        "bounce_ratio": -30.445783,
+        "double_top": true,
+        "double_top_peak1": 2785.8,
+        "double_top_peak2": 2725.0,
+        "downtrend": false,
+        "ema200": 2673.631603,
+        "ema50": 2590.9554,
+        "low_vol_bounce": false,
+        "recent_mean_volume": 17236034.4,
+        "red_confirm": true,
+        "stage4": true,
+        "vol20": 5667546.95,
+        "weak_bounce": true,
+        "weak_bounce_method": "single_bar_high"
+      },
+      "side": "short",
+      "symbol": "ADANIENT",
+      "vcp": null,
+      "warnings": []
+    },
+    {
+      "bar_pattern": null,
+      "cap_bucket": "small",
+      "close": 51.1,
+      "colour_change": null,
+      "context": {
+        "atr_pct": 3.919722,
+        "avg_volume_20": 20615509.65,
+        "dist_ema20_pct": -4.368789,
+        "dist_ema50_pct": -10.009716,
+        "high_52w": 73.94,
+        "higher_highs_lows": false,
+        "low_52w": 48.8,
+        "pct_above_52w_low": 4.713115,
+        "pct_from_20d_high": -18.695306,
+        "pct_from_52w_high": -30.889911,
+        "roc_20": -15.884774,
+        "rsi14": 34.592424,
+        "vol_ratio_20": 0.60874
+      },
+      "fno_eligible": true,
+      "fundamentals": {
+        "avg_volume": 18816849.0,
+        "debt_equity": null,
+        "eps_growth": 201.9,
+        "fcf_positive": null,
+        "fetched_at": "2026-09-16T04:55:54+00:00",
+        "industry": "Banks - Regional",
+        "market_cap_cr": 12560.900096,
+        "name": "Ujjivan Small Finance Bank Limited",
+        "revenue_growth": 49.6,
+        "roe": 13.235483,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Financial Services",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 150000.0,
+            "value": 18816849.0
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A",
+        "reasons": [
+          "raw score 70",
+          "regime alignment: partial",
+          "-> A"
+        ]
+      },
+      "indicators": {
+        "atr14": 2.002978,
+        "ema10": 51.836918,
+        "ema20": 53.434438,
+        "ema200": 59.133812,
+        "ema50": 56.783908,
+        "sma150": 61.505067,
+        "vol20": 20615509.65
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": null,
+      "market_cap_cr": 12560.900096,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": false,
+          "above_sma150": false,
+          "growth": true,
+          "near_52w_high": false,
+          "not_large_cap": true,
+          "rs_positive": false,
+          "sma150_above_ema200": true,
+          "stage2": false
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 2,
+        "technical_total": 7
+      },
+      "name": "UJJIVAN SMALL FINANC BANK",
+      "plan": {
+        "atr14": 2.002978,
+        "breakeven_trigger": null,
+        "entry": 50.9978,
+        "entry_max": null,
+        "extended_target": 46.8587,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": null,
+        "notes": [],
+        "prev_bar_low": null,
+        "r_value": 1.3797,
+        "reward_risk": 1.592955,
+        "risk_reference_price": 50.9978,
+        "side": "short",
+        "stop": 52.3775,
+        "stop_candidates": {
+          "atr": 54.002267,
+          "pct": 52.3775
+        },
+        "stop_distance_pct": 2.705411,
+        "stop_rule": "pct",
+        "target": 48.8,
+        "target_pct": -4.309598,
+        "target_rule": "structure",
+        "target_structure_level": 48.8,
+        "trail_weekly_ema": null,
+        "trail_weekly_ema_len": null,
+        "trail_weekly_sma": null,
+        "trail_weekly_sma_len": null,
+        "weekly_bars_available": null
+      },
+      "rank": 3,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 4 (close < EMA50 and < EMA200) | Double top structure | Weak bounce (ratio -0.27) | Low volume on bounce",
+      "rs_vs_nifty": -14.748993,
+      "score": {
+        "band": "B",
+        "components": [
+          {
+            "detail": null,
+            "label": "Stage 4 (close < EMA50 and < EMA200)",
+            "matched": true,
+            "max_points": 25.0,
+            "points": 25.0,
+            "rule_id": "stage4",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Lower highs and lower lows (20 bars)",
+            "matched": false,
+            "max_points": 20.0,
+            "points": 0.0,
+            "rule_id": "downtrend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Double top within tolerance",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "double_top",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Weak bounce",
+            "matched": true,
+            "max_points": 15.0,
+            "points": 15.0,
+            "rule_id": "weak_bounce",
+            "unit": "ratio",
+            "value": -0.267943
+          },
+          {
+            "detail": null,
+            "label": "Low-volume bounce",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "low_vol_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Red confirmation candle",
+            "matched": false,
+            "max_points": 10.0,
+            "points": 0.0,
+            "rule_id": "red_confirm",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "display": 70.0,
+        "max_possible": 100.0,
+        "normalised": 0.7,
+        "raw": 70.0,
+        "side": "short"
+      },
+      "sector": "Financial Services",
+      "short_signals": {
+        "bounce_ratio": -0.267943,
+        "double_top": true,
+        "double_top_peak1": 62.85,
+        "double_top_peak2": 61.44,
+        "downtrend": false,
+        "ema200": 59.133812,
+        "ema50": 56.783908,
+        "low_vol_bounce": true,
+        "recent_mean_volume": 14831208.4,
+        "red_confirm": false,
+        "stage4": true,
+        "vol20": 20615509.65,
+        "weak_bounce": true,
+        "weak_bounce_method": "single_bar_high"
+      },
+      "side": "short",
+      "symbol": "UJJIVANSFB",
+      "vcp": null,
+      "warnings": []
+    },
+    {
+      "bar_pattern": null,
+      "cap_bucket": "large",
+      "close": 4745.0,
+      "colour_change": null,
+      "context": {
+        "atr_pct": 2.263739,
+        "avg_volume_20": 372598.55,
+        "dist_ema20_pct": -2.545298,
+        "dist_ema50_pct": -2.870617,
+        "high_52w": 6271.0,
+        "higher_highs_lows": true,
+        "low_52w": 4499.8999,
+        "pct_above_52w_low": 5.44679,
+        "pct_from_20d_high": -8.984538,
+        "pct_from_52w_high": -24.334237,
+        "roc_20": -6.524569,
+        "rsi14": 41.82491,
+        "vol_ratio_20": 0.285616
+      },
+      "fno_eligible": true,
+      "fundamentals": {
+        "avg_volume": 279097.0,
+        "debt_equity": 0.26875,
+        "eps_growth": 13.6,
+        "fcf_positive": null,
+        "fetched_at": "2026-10-03T08:41:16+00:00",
+        "industry": "Packaged Foods",
+        "market_cap_cr": 115086.865203,
+        "name": "Britannia Industries Limited",
+        "revenue_growth": 8.2,
+        "roe": 50.995659,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Consumer Defensive",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 150000.0,
+            "value": 279097.0
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A",
+        "reasons": [
+          "raw score 65",
+          "regime alignment: partial",
+          "-> A"
+        ]
+      },
+      "indicators": {
+        "atr14": 107.414417,
+        "ema10": 4847.559163,
+        "ema20": 4868.928747,
+        "ema200": 5170.772843,
+        "ema50": 4885.236446,
+        "sma150": 5091.631999,
+        "vol20": 372598.55
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": null,
+      "market_cap_cr": 115086.865203,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": false,
+          "above_sma150": false,
+          "growth": false,
+          "near_52w_high": true,
+          "not_large_cap": false,
+          "rs_positive": false,
+          "sma150_above_ema200": false,
+          "stage2": false
+        },
+        "growth_met": false,
+        "level": "none",
+        "technical_met": 1,
+        "technical_total": 7
+      },
+      "name": "BRITANNIA INDUSTRIES LTD",
+      "plan": {
+        "atr14": 107.414417,
+        "breakeven_trigger": null,
+        "entry": 4735.51,
+        "entry_max": null,
+        "extended_target": 4351.165,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": null,
+        "notes": [
+          "recent low inside 1R; target set at 2R"
+        ],
+        "prev_bar_low": null,
+        "r_value": 128.115,
+        "reward_risk": 2.0,
+        "risk_reference_price": 4735.51,
+        "side": "short",
+        "stop": 4863.625,
+        "stop_candidates": {
+          "atr": 4896.631626,
+          "pct": 4863.625
+        },
+        "stop_distance_pct": 2.705411,
+        "stop_rule": "pct",
+        "target": 4479.28,
+        "target_pct": -5.410822,
+        "target_rule": "min_rr",
+        "target_structure_level": 4723.0,
+        "trail_weekly_ema": null,
+        "trail_weekly_ema_len": null,
+        "trail_weekly_sma": null,
+        "trail_weekly_sma_len": null,
+        "weekly_bars_available": null
+      },
+      "rank": 4,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 4 (close < EMA50 and < EMA200) | Double top structure | Low volume on bounce | Red confirmation candle",
+      "rs_vs_nifty": -5.388789,
+      "score": {
+        "band": "C",
+        "components": [
+          {
+            "detail": null,
+            "label": "Stage 4 (close < EMA50 and < EMA200)",
+            "matched": true,
+            "max_points": 25.0,
+            "points": 25.0,
+            "rule_id": "stage4",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Lower highs and lower lows (20 bars)",
+            "matched": false,
+            "max_points": 20.0,
+            "points": 0.0,
+            "rule_id": "downtrend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Double top within tolerance",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "double_top",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Weak bounce",
+            "matched": false,
+            "max_points": 15.0,
+            "points": 0.0,
+            "rule_id": "weak_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Low-volume bounce",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "low_vol_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Red confirmation candle",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "red_confirm",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "display": 65.0,
+        "max_possible": 100.0,
+        "normalised": 0.65,
+        "raw": 65.0,
+        "side": "short"
+      },
+      "sector": "Consumer Defensive",
+      "short_signals": {
+        "bounce_ratio": null,
+        "double_top": true,
+        "double_top_peak1": 5098.2998,
+        "double_top_peak2": 5213.3999,
+        "downtrend": false,
+        "ema200": 5170.772843,
+        "ema50": 4885.236446,
+        "low_vol_bounce": true,
+        "recent_mean_volume": 254050.6,
+        "red_confirm": true,
+        "stage4": true,
+        "vol20": 372598.55,
+        "weak_bounce": false,
+        "weak_bounce_method": "single_bar_high"
+      },
+      "side": "short",
+      "symbol": "BRITANNIA",
+      "vcp": null,
+      "warnings": []
+    },
+    {
+      "bar_pattern": null,
+      "cap_bucket": "mid",
+      "close": 1034.8,
+      "colour_change": null,
+      "context": {
+        "atr_pct": 2.651997,
+        "avg_volume_20": 719448.4,
+        "dist_ema20_pct": -5.134356,
+        "dist_ema50_pct": -6.54227,
+        "high_52w": 1514.7,
+        "higher_highs_lows": false,
+        "low_52w": 999.2,
+        "pct_above_52w_low": 3.56285,
+        "pct_from_20d_high": -13.730721,
+        "pct_from_52w_high": -31.682841,
+        "roc_20": -13.507188,
+        "rsi14": 30.686101,
+        "vol_ratio_20": 1.061819
+      },
+      "fno_eligible": true,
+      "fundamentals": {
+        "avg_volume": 887343.0,
+        "debt_equity": 0.02801,
+        "eps_growth": -16.6,
+        "fcf_positive": null,
+        "fetched_at": "2026-10-17T07:17:13+00:00",
+        "industry": "Electrical Equipment & Parts",
+        "market_cap_cr": 70349.665075,
+        "name": "Havells India Limited",
+        "revenue_growth": 19.5,
+        "roe": 17.264386,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Industrials",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 150000.0,
+            "value": 887343.0
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A",
+        "reasons": [
+          "raw score 65",
+          "regime alignment: partial",
+          "-> A"
+        ]
+      },
+      "indicators": {
+        "atr14": 27.442861,
+        "ema10": 1071.080012,
+        "ema20": 1090.805861,
+        "ema200": 1191.595548,
+        "ema50": 1107.238538,
+        "sma150": 1154.388667,
+        "vol20": 719448.4
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": null,
+      "market_cap_cr": 70349.665075,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": false,
+          "above_sma150": false,
+          "growth": false,
+          "near_52w_high": false,
+          "not_large_cap": true,
+          "rs_positive": false,
+          "sma150_above_ema200": false,
+          "stage2": false
+        },
+        "growth_met": false,
+        "level": "none",
+        "technical_met": 1,
+        "technical_total": 7
+      },
+      "name": "HAVELLS INDIA LIMITED",
+      "plan": {
+        "atr14": 27.442861,
+        "breakeven_trigger": null,
+        "entry": 1032.7304,
+        "entry_max": null,
+        "extended_target": 948.9116,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": null,
+        "notes": [
+          "recent low inside 1R; target set at 2R"
+        ],
+        "prev_bar_low": null,
+        "r_value": 27.9396,
+        "reward_risk": 2.0,
+        "risk_reference_price": 1032.7304,
+        "side": "short",
+        "stop": 1060.67,
+        "stop_candidates": {
+          "atr": 1073.894692,
+          "pct": 1060.67
+        },
+        "stop_distance_pct": 2.705411,
+        "stop_rule": "pct",
+        "target": 976.8512,
+        "target_pct": -5.410822,
+        "target_rule": "min_rr",
+        "target_structure_level": 1012.6,
+        "trail_weekly_ema": null,
+        "trail_weekly_ema_len": null,
+        "trail_weekly_sma": null,
+        "trail_weekly_sma_len": null,
+        "weekly_bars_available": null
+      },
+      "rank": 5,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 4 (close < EMA50 and < EMA200) | Double top structure | Low volume on bounce | Red confirmation candle",
+      "rs_vs_nifty": -12.371408,
+      "score": {
+        "band": "C",
+        "components": [
+          {
+            "detail": null,
+            "label": "Stage 4 (close < EMA50 and < EMA200)",
+            "matched": true,
+            "max_points": 25.0,
+            "points": 25.0,
+            "rule_id": "stage4",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Lower highs and lower lows (20 bars)",
+            "matched": false,
+            "max_points": 20.0,
+            "points": 0.0,
+            "rule_id": "downtrend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Double top within tolerance",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "double_top",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Weak bounce",
+            "matched": false,
+            "max_points": 15.0,
+            "points": 0.0,
+            "rule_id": "weak_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Low-volume bounce",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "low_vol_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Red confirmation candle",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "red_confirm",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "display": 65.0,
+        "max_possible": 100.0,
+        "normalised": 0.65,
+        "raw": 65.0,
+        "side": "short"
+      },
+      "sector": "Industrials",
+      "short_signals": {
+        "bounce_ratio": null,
+        "double_top": true,
+        "double_top_peak1": 1221.3,
+        "double_top_peak2": 1192.5,
+        "downtrend": false,
+        "ema200": 1191.595548,
+        "ema50": 1107.238538,
+        "low_vol_bounce": true,
+        "recent_mean_volume": 452446.0,
+        "red_confirm": true,
+        "stage4": true,
+        "vol20": 719448.4,
+        "weak_bounce": false,
+        "weak_bounce_method": "single_bar_high"
+      },
+      "side": "short",
+      "symbol": "HAVELLS",
+      "vcp": null,
+      "warnings": []
+    },
+    {
+      "bar_pattern": null,
+      "cap_bucket": "large",
+      "close": 5250.0,
+      "colour_change": null,
+      "context": {
+        "atr_pct": 2.751416,
+        "avg_volume_20": 765294.15,
+        "dist_ema20_pct": -2.14617,
+        "dist_ema50_pct": -2.067606,
+        "high_52w": 6049.0,
+        "higher_highs_lows": true,
+        "low_52w": 4671.5,
+        "pct_above_52w_low": 12.383603,
+        "pct_from_20d_high": -10.225718,
+        "pct_from_52w_high": -13.208795,
+        "roc_20": -8.719464,
+        "rsi14": 43.870238,
+        "vol_ratio_20": 0.504917
+      },
+      "fno_eligible": true,
+      "fundamentals": {
+        "avg_volume": 703762.0,
+        "debt_equity": 0.0357,
+        "eps_growth": -17.2,
+        "fcf_positive": null,
+        "fetched_at": "2026-09-15T05:50:08+00:00",
+        "industry": "Auto Manufacturers",
+        "market_cap_cr": 105284.278682,
+        "name": "Hero MotoCorp Limited",
+        "revenue_growth": 34.9,
+        "roe": 25.206377,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Consumer Cyclical",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 150000.0,
+            "value": 703762.0
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A",
+        "reasons": [
+          "raw score 65",
+          "regime alignment: partial",
+          "-> A"
+        ]
+      },
+      "indicators": {
+        "atr14": 144.449347,
+        "ema10": 5323.171787,
+        "ema20": 5365.145119,
+        "ema200": 5286.947969,
+        "ema50": 5360.841088,
+        "sma150": 5242.932002,
+        "vol20": 765294.15
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": null,
+      "market_cap_cr": 105284.278682,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": false,
+          "above_sma150": true,
+          "growth": true,
+          "near_52w_high": true,
+          "not_large_cap": false,
+          "rs_positive": false,
+          "sma150_above_ema200": false,
+          "stage2": false
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 2,
+        "technical_total": 7
+      },
+      "name": "HERO MOTOCORP LIMITED",
+      "plan": {
+        "atr14": 144.449347,
+        "breakeven_trigger": null,
+        "entry": 5239.5,
+        "entry_max": null,
+        "extended_target": 4814.25,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": null,
+        "notes": [
+          "recent low inside 1R; target set at 2R"
+        ],
+        "prev_bar_low": null,
+        "r_value": 141.75,
+        "reward_risk": 2.0,
+        "risk_reference_price": 5239.5,
+        "side": "short",
+        "stop": 5381.25,
+        "stop_candidates": {
+          "atr": 5456.17402,
+          "pct": 5381.25
+        },
+        "stop_distance_pct": 2.705411,
+        "stop_rule": "pct",
+        "target": 4956.0,
+        "target_pct": -5.410822,
+        "target_rule": "min_rr",
+        "target_structure_level": 5125.5,
+        "trail_weekly_ema": null,
+        "trail_weekly_ema_len": null,
+        "trail_weekly_sma": null,
+        "trail_weekly_sma_len": null,
+        "weekly_bars_available": null
+      },
+      "rank": 6,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 4 (close < EMA50 and < EMA200) | Double top structure | Low volume on bounce | Red confirmation candle",
+      "rs_vs_nifty": -7.583684,
+      "score": {
+        "band": "C",
+        "components": [
+          {
+            "detail": null,
+            "label": "Stage 4 (close < EMA50 and < EMA200)",
+            "matched": true,
+            "max_points": 25.0,
+            "points": 25.0,
+            "rule_id": "stage4",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Lower highs and lower lows (20 bars)",
+            "matched": false,
+            "max_points": 20.0,
+            "points": 0.0,
+            "rule_id": "downtrend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Double top within tolerance",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "double_top",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Weak bounce",
+            "matched": false,
+            "max_points": 15.0,
+            "points": 0.0,
+            "rule_id": "weak_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Low-volume bounce",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "low_vol_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Red confirmation candle",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "red_confirm",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "display": 65.0,
+        "max_possible": 100.0,
+        "normalised": 0.65,
+        "raw": 65.0,
+        "side": "short"
+      },
+      "sector": "Consumer Cyclical",
+      "short_signals": {
+        "bounce_ratio": null,
+        "double_top": true,
+        "double_top_peak1": 5751.5,
+        "double_top_peak2": 5848.0,
+        "downtrend": false,
+        "ema200": 5286.947969,
+        "ema50": 5360.841088,
+        "low_vol_bounce": true,
+        "recent_mean_volume": 358618.8,
+        "red_confirm": true,
+        "stage4": true,
+        "vol20": 765294.15,
+        "weak_bounce": false,
+        "weak_bounce_method": "single_bar_high"
+      },
+      "side": "short",
+      "symbol": "HEROMOTOCO",
+      "vcp": null,
+      "warnings": []
+    },
+    {
+      "bar_pattern": null,
+      "cap_bucket": "large",
+      "close": 404.5,
+      "colour_change": null,
+      "context": {
+        "atr_pct": 1.898106,
+        "avg_volume_20": 12826793.05,
+        "dist_ema20_pct": -0.991952,
+        "dist_ema50_pct": -0.193643,
+        "high_52w": 454.0,
+        "higher_highs_lows": true,
+        "low_52w": 360.75,
+        "pct_above_52w_low": 12.127512,
+        "pct_from_20d_high": -3.66754,
+        "pct_from_52w_high": -10.903084,
+        "roc_20": -0.942819,
+        "rsi14": 46.855582,
+        "vol_ratio_20": 0.338784
+      },
+      "fno_eligible": true,
+      "fundamentals": {
+        "avg_volume": 10021076.0,
+        "debt_equity": null,
+        "eps_growth": 758.3,
+        "fcf_positive": true,
+        "fetched_at": "2026-12-12T17:30:55+00:00",
+        "industry": "Insurance - Life",
+        "market_cap_cr": 257269.275034,
+        "name": "Life Insurance Corporation of India",
+        "revenue_growth": 9.8,
+        "roe": 40.567002,
+        "roe_source": "returnOnEquity",
+        "sector": "Financial Services",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 150000.0,
+            "value": 10021076.0
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A",
+        "reasons": [
+          "raw score 65",
+          "regime alignment: partial",
+          "-> A"
+        ]
+      },
+      "indicators": {
+        "atr14": 7.67784,
+        "ema10": 409.651995,
+        "ema20": 408.552646,
+        "ema200": 410.104525,
+        "ema50": 405.284804,
+        "sma150": 409.702833,
+        "vol20": 12826793.05
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": null,
+      "market_cap_cr": 257269.275034,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": false,
+          "above_sma150": false,
+          "growth": true,
+          "near_52w_high": true,
+          "not_large_cap": false,
+          "rs_positive": true,
+          "sma150_above_ema200": false,
+          "stage2": false
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 2,
+        "technical_total": 7
+      },
+      "name": "LIFE INSURA CORP OF INDIA",
+      "plan": {
+        "atr14": 7.67784,
+        "breakeven_trigger": null,
+        "entry": 403.691,
+        "entry_max": null,
+        "extended_target": 370.9265,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": null,
+        "notes": [
+          "recent low inside 1R; target set at 2R"
+        ],
+        "prev_bar_low": null,
+        "r_value": 10.9215,
+        "reward_risk": 2.0,
+        "risk_reference_price": 403.691,
+        "side": "short",
+        "stop": 414.6125,
+        "stop_candidates": {
+          "atr": 415.20776,
+          "pct": 414.6125
+        },
+        "stop_distance_pct": 2.705411,
+        "stop_rule": "pct",
+        "target": 381.848,
+        "target_pct": -5.410822,
+        "target_rule": "min_rr",
+        "target_structure_level": 401.0,
+        "trail_weekly_ema": null,
+        "trail_weekly_ema_len": null,
+        "trail_weekly_sma": null,
+        "trail_weekly_sma_len": null,
+        "weekly_bars_available": null
+      },
+      "rank": 7,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 4 (close < EMA50 and < EMA200) | Double top structure | Low volume on bounce | Red confirmation candle",
+      "rs_vs_nifty": 0.192962,
+      "score": {
+        "band": "C",
+        "components": [
+          {
+            "detail": null,
+            "label": "Stage 4 (close < EMA50 and < EMA200)",
+            "matched": true,
+            "max_points": 25.0,
+            "points": 25.0,
+            "rule_id": "stage4",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Lower highs and lower lows (20 bars)",
+            "matched": false,
+            "max_points": 20.0,
+            "points": 0.0,
+            "rule_id": "downtrend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Double top within tolerance",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "double_top",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Weak bounce",
+            "matched": false,
+            "max_points": 15.0,
+            "points": 0.0,
+            "rule_id": "weak_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Low-volume bounce",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "low_vol_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Red confirmation candle",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "red_confirm",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "display": 65.0,
+        "max_possible": 100.0,
+        "normalised": 0.65,
+        "raw": 65.0,
+        "side": "short"
+      },
+      "sector": "Financial Services",
+      "short_signals": {
+        "bounce_ratio": null,
+        "double_top": true,
+        "double_top_peak1": 417.35,
+        "double_top_peak2": 419.9,
+        "downtrend": false,
+        "ema200": 410.104525,
+        "ema50": 405.284804,
+        "low_vol_bounce": true,
+        "recent_mean_volume": 4259647.8,
+        "red_confirm": true,
+        "stage4": true,
+        "vol20": 12826793.05,
+        "weak_bounce": false,
+        "weak_bounce_method": "single_bar_high"
+      },
+      "side": "short",
+      "symbol": "LICI",
+      "vcp": null,
+      "warnings": []
+    },
+    {
+      "bar_pattern": null,
+      "cap_bucket": "large",
+      "close": 187.06,
+      "colour_change": null,
+      "context": {
+        "atr_pct": 2.688783,
+        "avg_volume_20": 11202147.2,
+        "dist_ema20_pct": -2.566671,
+        "dist_ema50_pct": -1.082388,
+        "high_52w": 272.5,
+        "higher_highs_lows": true,
+        "low_52w": 156.79,
+        "pct_above_52w_low": 19.306078,
+        "pct_from_20d_high": -8.826827,
+        "pct_from_52w_high": -31.354128,
+        "roc_20": -1.052632,
+        "rsi14": 42.864043,
+        "vol_ratio_20": 0.397333
+      },
+      "fno_eligible": true,
+      "fundamentals": {
+        "avg_volume": 16590716.0,
+        "debt_equity": 0.27753,
+        "eps_growth": 4.5,
+        "fcf_positive": true,
+        "fetched_at": "2026-11-07T09:24:45+00:00",
+        "industry": "Information Technology Services",
+        "market_cap_cr": 195898.166477,
+        "name": "Wipro Limited",
+        "revenue_growth": 9.1,
+        "roe": 15.939,
+        "roe_source": "returnOnEquity",
+        "sector": "Technology",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 150000.0,
+            "value": 16590716.0
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "A",
+        "reasons": [
+          "raw score 65",
+          "regime alignment: partial",
+          "-> A"
+        ]
+      },
+      "indicators": {
+        "atr14": 5.029638,
+        "ema10": 190.782002,
+        "ema20": 191.987692,
+        "ema200": 193.161489,
+        "ema50": 189.106869,
+        "sma150": 182.180533,
+        "vol20": 11202147.2
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": null,
+      "market_cap_cr": 195898.166477,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": false,
+          "above_sma150": true,
+          "growth": false,
+          "near_52w_high": false,
+          "not_large_cap": false,
+          "rs_positive": true,
+          "sma150_above_ema200": false,
+          "stage2": false
+        },
+        "growth_met": false,
+        "level": "none",
+        "technical_met": 2,
+        "technical_total": 7
+      },
+      "name": "WIPRO LTD",
+      "plan": {
+        "atr14": 5.029638,
+        "breakeven_trigger": null,
+        "entry": 186.68588,
+        "entry_max": null,
+        "extended_target": 171.53402,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": null,
+        "notes": [
+          "recent low inside 1R; target set at 2R"
+        ],
+        "prev_bar_low": null,
+        "r_value": 5.05062,
+        "reward_risk": 2.0,
+        "risk_reference_price": 186.68588,
+        "side": "short",
+        "stop": 191.7365,
+        "stop_candidates": {
+          "atr": 194.230337,
+          "pct": 191.7365
+        },
+        "stop_distance_pct": 2.705411,
+        "stop_rule": "pct",
+        "target": 176.58464,
+        "target_pct": -5.410822,
+        "target_rule": "min_rr",
+        "target_structure_level": 183.73,
+        "trail_weekly_ema": null,
+        "trail_weekly_ema_len": null,
+        "trail_weekly_sma": null,
+        "trail_weekly_sma_len": null,
+        "weekly_bars_available": null
+      },
+      "rank": 8,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 4 (close < EMA50 and < EMA200) | Double top structure | Low volume on bounce | Red confirmation candle",
+      "rs_vs_nifty": 0.083149,
+      "score": {
+        "band": "C",
+        "components": [
+          {
+            "detail": null,
+            "label": "Stage 4 (close < EMA50 and < EMA200)",
+            "matched": true,
+            "max_points": 25.0,
+            "points": 25.0,
+            "rule_id": "stage4",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Lower highs and lower lows (20 bars)",
+            "matched": false,
+            "max_points": 20.0,
+            "points": 0.0,
+            "rule_id": "downtrend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Double top within tolerance",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "double_top",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Weak bounce",
+            "matched": false,
+            "max_points": 15.0,
+            "points": 0.0,
+            "rule_id": "weak_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Low-volume bounce",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "low_vol_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Red confirmation candle",
+            "matched": true,
+            "max_points": 10.0,
+            "points": 10.0,
+            "rule_id": "red_confirm",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "display": 65.0,
+        "max_possible": 100.0,
+        "normalised": 0.65,
+        "raw": 65.0,
+        "side": "short"
+      },
+      "sector": "Technology",
+      "short_signals": {
+        "bounce_ratio": null,
+        "double_top": true,
+        "double_top_peak1": 202.0,
+        "double_top_peak2": 205.17,
+        "downtrend": false,
+        "ema200": 193.161489,
+        "ema50": 189.106869,
+        "low_vol_bounce": true,
+        "recent_mean_volume": 6284748.2,
+        "red_confirm": true,
+        "stage4": true,
+        "vol20": 11202147.2,
+        "weak_bounce": false,
+        "weak_bounce_method": "single_bar_high"
+      },
+      "side": "short",
+      "symbol": "WIPRO",
+      "vcp": null,
+      "warnings": []
+    },
+    {
+      "bar_pattern": null,
+      "cap_bucket": "large",
+      "close": 790.0,
+      "colour_change": null,
+      "context": {
+        "atr_pct": 2.74145,
+        "avg_volume_20": 2845761.35,
+        "dist_ema20_pct": -1.424063,
+        "dist_ema50_pct": -3.28166,
+        "high_52w": 980.9,
+        "higher_highs_lows": false,
+        "low_52w": 525.5,
+        "pct_above_52w_low": 50.333016,
+        "pct_from_20d_high": -5.321189,
+        "pct_from_52w_high": -19.461719,
+        "roc_20": 1.425087,
+        "rsi14": 43.865193,
+        "vol_ratio_20": 0.669886
+      },
+      "fno_eligible": true,
+      "fundamentals": {
+        "avg_volume": 2915326.0,
+        "debt_equity": 0.01885,
+        "eps_growth": 43.4,
+        "fcf_positive": true,
+        "fetched_at": "2026-11-21T10:24:38+00:00",
+        "industry": "Electrical Equipment & Parts",
+        "market_cap_cr": 124778.892493,
+        "name": "CG Power and Industrial Solutions Limited",
+        "revenue_growth": 30.1,
+        "roe": 16.371,
+        "roe_source": "returnOnEquity",
+        "sector": "Industrials",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 150000.0,
+            "value": 2915326.0
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "B+",
+        "reasons": [
+          "raw score 60",
+          "regime alignment: partial",
+          "-> B+"
+        ]
+      },
+      "indicators": {
+        "atr14": 21.657454,
+        "ema10": 797.67647,
+        "ema20": 801.412624,
+        "ema200": 822.116569,
+        "ema50": 816.804753,
+        "sma150": 870.799,
+        "vol20": 2845761.35
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": null,
+      "market_cap_cr": 124778.892493,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": true,
+          "above_sma150": false,
+          "growth": true,
+          "near_52w_high": true,
+          "not_large_cap": false,
+          "rs_positive": true,
+          "sma150_above_ema200": true,
+          "stage2": false
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 4,
+        "technical_total": 7
+      },
+      "name": "CG POWER AND IND SOL LTD",
+      "plan": {
+        "atr14": 21.657454,
+        "breakeven_trigger": null,
+        "entry": 788.42,
+        "entry_max": null,
+        "extended_target": 724.43,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": null,
+        "notes": [
+          "recent low inside 1R; target set at 2R"
+        ],
+        "prev_bar_low": null,
+        "r_value": 21.33,
+        "reward_risk": 2.0,
+        "risk_reference_price": 788.42,
+        "side": "short",
+        "stop": 809.75,
+        "stop_candidates": {
+          "atr": 820.906181,
+          "pct": 809.75
+        },
+        "stop_distance_pct": 2.705411,
+        "stop_rule": "pct",
+        "target": 745.76,
+        "target_pct": -5.410822,
+        "target_rule": "min_rr",
+        "target_structure_level": 780.2,
+        "trail_weekly_ema": null,
+        "trail_weekly_ema_len": null,
+        "trail_weekly_sma": null,
+        "trail_weekly_sma_len": null,
+        "weekly_bars_available": null
+      },
+      "rank": 9,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 4 (close < EMA50 and < EMA200) | Double top structure | Weak bounce (ratio -0.31)",
+      "rs_vs_nifty": 2.560867,
+      "score": {
+        "band": "C",
+        "components": [
+          {
+            "detail": null,
+            "label": "Stage 4 (close < EMA50 and < EMA200)",
+            "matched": true,
+            "max_points": 25.0,
+            "points": 25.0,
+            "rule_id": "stage4",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Lower highs and lower lows (20 bars)",
+            "matched": false,
+            "max_points": 20.0,
+            "points": 0.0,
+            "rule_id": "downtrend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Double top within tolerance",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "double_top",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Weak bounce",
+            "matched": true,
+            "max_points": 15.0,
+            "points": 15.0,
+            "rule_id": "weak_bounce",
+            "unit": "ratio",
+            "value": -0.310268
+          },
+          {
+            "detail": null,
+            "label": "Low-volume bounce",
+            "matched": false,
+            "max_points": 10.0,
+            "points": 0.0,
+            "rule_id": "low_vol_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Red confirmation candle",
+            "matched": false,
+            "max_points": 10.0,
+            "points": 0.0,
+            "rule_id": "red_confirm",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "display": 60.0,
+        "max_possible": 100.0,
+        "normalised": 0.6,
+        "raw": 60.0,
+        "side": "short"
+      },
+      "sector": "Industrials",
+      "short_signals": {
+        "bounce_ratio": -0.310268,
+        "double_top": true,
+        "double_top_peak1": 848.7,
+        "double_top_peak2": 834.4,
+        "downtrend": false,
+        "ema200": 822.116569,
+        "ema50": 816.804753,
+        "low_vol_bounce": false,
+        "recent_mean_volume": 3282941.6,
+        "red_confirm": false,
+        "stage4": true,
+        "vol20": 2845761.35,
+        "weak_bounce": true,
+        "weak_bounce_method": "single_bar_high"
+      },
+      "side": "short",
+      "symbol": "CGPOWER",
+      "vcp": null,
+      "warnings": []
+    },
+    {
+      "bar_pattern": null,
+      "cap_bucket": "small",
+      "close": 198.01,
+      "colour_change": null,
+      "context": {
+        "atr_pct": 5.211102,
+        "avg_volume_20": 8340453.25,
+        "dist_ema20_pct": -5.498187,
+        "dist_ema50_pct": -9.038365,
+        "high_52w": 253.99,
+        "higher_highs_lows": false,
+        "low_52w": 169.8375,
+        "pct_above_52w_low": 16.587915,
+        "pct_from_20d_high": -20.662713,
+        "pct_from_52w_high": -22.040238,
+        "roc_20": -19.834008,
+        "rsi14": 40.132007,
+        "vol_ratio_20": 1.12321
+      },
+      "fno_eligible": true,
+      "fundamentals": {
+        "avg_volume": 2911473.0,
+        "debt_equity": null,
+        "eps_growth": 25.2,
+        "fcf_positive": null,
+        "fetched_at": "2026-10-24T07:42:25+00:00",
+        "industry": "Banks - Regional",
+        "market_cap_cr": 21997.459866,
+        "name": "City Union Bank Limited",
+        "revenue_growth": 23.3,
+        "roe": 13.278029,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Financial Services",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 150000.0,
+            "value": 2911473.0
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "B+",
+        "reasons": [
+          "raw score 60",
+          "regime alignment: partial",
+          "-> B+"
+        ]
+      },
+      "indicators": {
+        "atr14": 10.318504,
+        "ema10": 202.06177,
+        "ema20": 209.530371,
+        "ema200": 211.96116,
+        "ema50": 217.685182,
+        "sma150": 217.24925,
+        "vol20": 8340453.25
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": null,
+      "market_cap_cr": 21997.459866,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": false,
+          "above_sma150": false,
+          "growth": true,
+          "near_52w_high": true,
+          "not_large_cap": true,
+          "rs_positive": false,
+          "sma150_above_ema200": true,
+          "stage2": false
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 3,
+        "technical_total": 7
+      },
+      "name": "CITY UNION BANK LTD",
+      "plan": {
+        "atr14": 10.318504,
+        "breakeven_trigger": null,
+        "entry": 197.61398,
+        "entry_max": null,
+        "extended_target": 181.57517,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": null,
+        "notes": [],
+        "prev_bar_low": null,
+        "r_value": 5.34627,
+        "reward_risk": 1.779555,
+        "risk_reference_price": 197.61398,
+        "side": "short",
+        "stop": 202.96025,
+        "stop_candidates": {
+          "atr": 213.091735,
+          "pct": 202.96025
+        },
+        "stop_distance_pct": 2.705411,
+        "stop_rule": "pct",
+        "target": 188.1,
+        "target_pct": -4.814427,
+        "target_rule": "structure",
+        "target_structure_level": 188.1,
+        "trail_weekly_ema": null,
+        "trail_weekly_ema_len": null,
+        "trail_weekly_sma": null,
+        "trail_weekly_sma_len": null,
+        "weekly_bars_available": null
+      },
+      "rank": 10,
+      "rank_reason": null,
+      "rank_status": "ranked",
+      "reason_text": "Stage 4 (close < EMA50 and < EMA200) | Double top structure | Weak bounce (ratio -1.45)",
+      "rs_vs_nifty": -18.698228,
+      "score": {
+        "band": "C",
+        "components": [
+          {
+            "detail": null,
+            "label": "Stage 4 (close < EMA50 and < EMA200)",
+            "matched": true,
+            "max_points": 25.0,
+            "points": 25.0,
+            "rule_id": "stage4",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Lower highs and lower lows (20 bars)",
+            "matched": false,
+            "max_points": 20.0,
+            "points": 0.0,
+            "rule_id": "downtrend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Double top within tolerance",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "double_top",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Weak bounce",
+            "matched": true,
+            "max_points": 15.0,
+            "points": 15.0,
+            "rule_id": "weak_bounce",
+            "unit": "ratio",
+            "value": -1.451381
+          },
+          {
+            "detail": null,
+            "label": "Low-volume bounce",
+            "matched": false,
+            "max_points": 10.0,
+            "points": 0.0,
+            "rule_id": "low_vol_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Red confirmation candle",
+            "matched": false,
+            "max_points": 10.0,
+            "points": 0.0,
+            "rule_id": "red_confirm",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "display": 60.0,
+        "max_possible": 100.0,
+        "normalised": 0.6,
+        "raw": 60.0,
+        "side": "short"
+      },
+      "sector": "Financial Services",
+      "short_signals": {
+        "bounce_ratio": -1.451381,
+        "double_top": true,
+        "double_top_peak1": 253.99,
+        "double_top_peak2": 249.58,
+        "downtrend": false,
+        "ema200": 211.96116,
+        "ema50": 217.685182,
+        "low_vol_bounce": false,
+        "recent_mean_volume": 13682001.8,
+        "red_confirm": false,
+        "stage4": true,
+        "vol20": 8340453.25,
+        "weak_bounce": true,
+        "weak_bounce_method": "single_bar_high"
+      },
+      "side": "short",
+      "symbol": "CUB",
+      "vcp": null,
+      "warnings": []
+    },
+    {
+      "bar_pattern": null,
+      "cap_bucket": "mid",
+      "close": 2953.1001,
+      "colour_change": null,
+      "context": {
+        "atr_pct": 2.620671,
+        "avg_volume_20": 241826.05,
+        "dist_ema20_pct": -3.848052,
+        "dist_ema50_pct": -7.675967,
+        "high_52w": 4074.8,
+        "higher_highs_lows": false,
+        "low_52w": 2877.5,
+        "pct_above_52w_low": 2.627284,
+        "pct_from_20d_high": -12.107498,
+        "pct_from_52w_high": -27.527729,
+        "roc_20": -7.018259,
+        "rsi14": 34.341439,
+        "vol_ratio_20": 0.606601
+      },
+      "fno_eligible": true,
+      "fundamentals": {
+        "avg_volume": 209652.0,
+        "debt_equity": 0.01473,
+        "eps_growth": 38.7,
+        "fcf_positive": null,
+        "fetched_at": "2026-09-15T05:53:02+00:00",
+        "industry": "Building Products & Equipment",
+        "market_cap_cr": 42627.045786,
+        "name": "The Supreme Industries Limited",
+        "revenue_growth": 4.2,
+        "roe": 16.735092,
+        "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+        "sector": "Industrials",
+        "source": "yfinance.Ticker.info"
+      },
+      "gate": {
+        "checks": [
+          {
+            "field": "avg_volume",
+            "op": ">=",
+            "outcome": "pass",
+            "threshold": 150000.0,
+            "value": 209652.0
+          }
+        ],
+        "excluded": false,
+        "passed": true,
+        "reason": null
+      },
+      "grade": {
+        "alignment": "partial",
+        "fundamentals_strong": null,
+        "grade": "B+",
+        "reasons": [
+          "raw score 60",
+          "regime alignment: partial",
+          "-> B+"
+        ]
+      },
+      "indicators": {
+        "atr14": 77.391031,
+        "ema10": 3005.092222,
+        "ema20": 3071.284728,
+        "ema200": 3445.608053,
+        "ema50": 3198.625547,
+        "sma150": 3394.762653,
+        "vol20": 241826.05
+      },
+      "last_bar_date": "2026-12-23",
+      "leg": null,
+      "market_cap_cr": 42627.045786,
+      "multibagger": {
+        "criteria": {
+          "above_52w_low": false,
+          "above_sma150": false,
+          "growth": true,
+          "near_52w_high": false,
+          "not_large_cap": true,
+          "rs_positive": false,
+          "sma150_above_ema200": false,
+          "stage2": false
+        },
+        "growth_met": true,
+        "level": "none",
+        "technical_met": 1,
+        "technical_total": 7
+      },
+      "name": "SUPREME INDUSTRIES LTD",
+      "plan": {
+        "atr14": 77.391031,
+        "breakeven_trigger": null,
+        "entry": 2947.1939,
+        "entry_max": null,
+        "extended_target": 2707.992792,
+        "extended_target_r": 3.0,
+        "floor_applied": false,
+        "multibagger_arm_price": null,
+        "notes": [
+          "recent low inside 1R; target set at 2R"
+        ],
+        "prev_bar_low": null,
+        "r_value": 79.733703,
+        "reward_risk": 2.0,
+        "risk_reference_price": 2947.1939,
+        "side": "short",
+        "stop": 3026.927602,
+        "stop_candidates": {
+          "atr": 3063.280446,
+          "pct": 3026.927602
+        },
+        "stop_distance_pct": 2.705411,
+        "stop_rule": "pct",
+        "target": 2787.726494,
+        "target_pct": -5.410822,
+        "target_rule": "min_rr",
+        "target_structure_level": 2877.5,
+        "trail_weekly_ema": null,
+        "trail_weekly_ema_len": null,
+        "trail_weekly_sma": null,
+        "trail_weekly_sma_len": null,
+        "weekly_bars_available": null
+      },
+      "rank": null,
+      "rank_reason": "outside top 10",
+      "rank_status": "not_in_top_n",
+      "reason_text": "Stage 4 (close < EMA50 and < EMA200) | Double top structure | Weak bounce (ratio -0.45)",
+      "rs_vs_nifty": -5.882478,
+      "score": {
+        "band": "C",
+        "components": [
+          {
+            "detail": null,
+            "label": "Stage 4 (close < EMA50 and < EMA200)",
+            "matched": true,
+            "max_points": 25.0,
+            "points": 25.0,
+            "rule_id": "stage4",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Lower highs and lower lows (20 bars)",
+            "matched": false,
+            "max_points": 20.0,
+            "points": 0.0,
+            "rule_id": "downtrend",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Double top within tolerance",
+            "matched": true,
+            "max_points": 20.0,
+            "points": 20.0,
+            "rule_id": "double_top",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Weak bounce",
+            "matched": true,
+            "max_points": 15.0,
+            "points": 15.0,
+            "rule_id": "weak_bounce",
+            "unit": "ratio",
+            "value": -0.448406
+          },
+          {
+            "detail": null,
+            "label": "Low-volume bounce",
+            "matched": false,
+            "max_points": 10.0,
+            "points": 0.0,
+            "rule_id": "low_vol_bounce",
+            "unit": null,
+            "value": null
+          },
+          {
+            "detail": null,
+            "label": "Red confirmation candle",
+            "matched": false,
+            "max_points": 10.0,
+            "points": 0.0,
+            "rule_id": "red_confirm",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "display": 60.0,
+        "max_possible": 100.0,
+        "normalised": 0.6,
+        "raw": 60.0,
+        "side": "short"
+      },
+      "sector": "Industrials",
+      "short_signals": {
+        "bounce_ratio": -0.448406,
+        "double_top": true,
+        "double_top_peak1": 3418.8,
+        "double_top_peak2": 3359.8999,
+        "downtrend": false,
+        "ema200": 3445.608053,
+        "ema50": 3198.625547,
+        "low_vol_bounce": false,
+        "recent_mean_volume": 381329.8,
+        "red_confirm": false,
+        "stage4": true,
+        "vol20": 241826.05,
+        "weak_bounce": true,
+        "weak_bounce_method": "single_bar_high"
+      },
+      "side": "short",
+      "symbol": "SUPREMEIND",
+      "vcp": null,
+      "warnings": []
+    }
+  ],
+  "run_id": "2026-12-23_v003_2cb61d84",
+  "schema_version": 2
+}
