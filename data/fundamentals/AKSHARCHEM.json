@@ -1,0 +1,15 @@
+{
+  "avg_volume": 7165.0,
+  "debt_equity": 0.35776,
+  "eps_growth": null,
+  "fcf_positive": false,
+  "fetched_at": "2026-12-26T09:13:21+00:00",
+  "industry": "Specialty Chemicals",
+  "market_cap_cr": 259.509248,
+  "name": "AksharChem (India) Limited",
+  "revenue_growth": 79.7,
+  "roe": 10.414,
+  "roe_source": "returnOnEquity",
+  "sector": "Basic Materials",
+  "source": "yfinance.Ticker.info"
+}

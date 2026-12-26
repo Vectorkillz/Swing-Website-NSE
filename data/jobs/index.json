@@ -2,6 +2,22 @@
   "jobs": [
     {
       "counters": {
+        "failed": 0,
+        "fetched": 123,
+        "shard": "0/20",
+        "skipped_fresh": 0,
+        "symbols": 123
+      },
+      "duration_s": 88.5,
+      "finished_at": "2026-12-26T09:14:45+00:00",
+      "job": "refresh_fundamentals",
+      "n_errors": 0,
+      "run_id": null,
+      "started_at": "2026-12-26T09:13:16+00:00",
+      "status": "ok"
+    },
+    {
+      "counters": {
         "banned": 0,
         "below_min_score": 1,
         "breadth_above_ema200": 574,
@@ -3279,19 +3295,6 @@
       "run_id": "2026-09-28_v003_2cfc9d92",
       "started_at": "2026-09-28T18:39:33+00:00",
       "status": "degraded"
-    },
-    {
-      "counters": {
-        "n_symbols": 211,
-        "source": "live"
-      },
-      "duration_s": 0.5,
-      "finished_at": "2026-09-27T08:30:01+00:00",
-      "job": "refresh_universe",
-      "n_errors": 0,
-      "run_id": null,
-      "started_at": "2026-09-27T08:30:01+00:00",
-      "status": "ok"
     },
     {
       "counters": {

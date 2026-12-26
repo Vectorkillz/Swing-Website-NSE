@@ -1,0 +1,15 @@
+{
+  "avg_volume": 203061.0,
+  "debt_equity": 0.89372,
+  "eps_growth": 257.1,
+  "fcf_positive": false,
+  "fetched_at": "2026-12-26T09:13:22+00:00",
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "market_cap_cr": 707.936768,
+  "name": "Amanta Healthcare Limited",
+  "revenue_growth": 17.299999999999997,
+  "roe": 8.355,
+  "roe_source": "returnOnEquity",
+  "sector": "Healthcare",
+  "source": "yfinance.Ticker.info"
+}

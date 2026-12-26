@@ -1,0 +1,15 @@
+{
+  "avg_volume": 1294185.0,
+  "debt_equity": 0.27557,
+  "eps_growth": null,
+  "fcf_positive": true,
+  "fetched_at": "2026-12-26T09:13:39+00:00",
+  "industry": "Software - Infrastructure",
+  "market_cap_cr": 8988.512256,
+  "name": "E2E Networks Limited",
+  "revenue_growth": 410.79999999999995,
+  "roe": 6.9430000000000005,
+  "roe_source": "returnOnEquity",
+  "sector": "Technology",
+  "source": "yfinance.Ticker.info"
+}

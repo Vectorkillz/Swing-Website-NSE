@@ -1,0 +1,15 @@
+{
+  "avg_volume": 13818.0,
+  "debt_equity": 0.05729,
+  "eps_growth": 76.4,
+  "fcf_positive": false,
+  "fetched_at": "2026-12-26T09:14:34+00:00",
+  "industry": "Metal Fabrication",
+  "market_cap_cr": 313.7696,
+  "name": "Tamboli Industries Limited",
+  "revenue_growth": 22.7,
+  "roe": 9.977,
+  "roe_source": "returnOnEquity",
+  "sector": "Industrials",
+  "source": "yfinance.Ticker.info"
+}

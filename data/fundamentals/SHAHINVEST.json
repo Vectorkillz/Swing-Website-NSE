@@ -1,0 +1,15 @@
+{
+  "avg_volume": 114821.0,
+  "debt_equity": 0.19954,
+  "eps_growth": -27.700000000000003,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-26T09:14:26+00:00",
+  "industry": "Capital Markets",
+  "market_cap_cr": 293.839104,
+  "name": "Shah Investor's Home Limited",
+  "revenue_growth": -5.6000000000000005,
+  "roe": 4.040770035569133,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "sector": "Financial Services",
+  "source": "yfinance.Ticker.info"
+}

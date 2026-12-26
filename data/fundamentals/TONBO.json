@@ -1,0 +1,15 @@
+{
+  "avg_volume": 2979068.0,
+  "debt_equity": 0.31227,
+  "eps_growth": null,
+  "fcf_positive": null,
+  "fetched_at": "2026-12-26T09:14:37+00:00",
+  "industry": "Aerospace & Defense",
+  "market_cap_cr": 10201.3689856,
+  "name": "Tonbo Imaging India Limited",
+  "revenue_growth": 1963.3,
+  "roe": 10.4379688509013,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "sector": "Industrials",
+  "source": "yfinance.Ticker.info"
+}

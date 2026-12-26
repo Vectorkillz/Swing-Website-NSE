@@ -1,14 +1,14 @@
 {
-  "avg_volume": 3126765.0,
+  "avg_volume": 1122866.0,
   "debt_equity": 0.38423,
   "eps_growth": 145.5,
   "fcf_positive": null,
-  "fetched_at": "2026-12-05T11:18:51+00:00",
+  "fetched_at": "2026-12-26T09:14:07+00:00",
   "industry": "Packaged Foods",
-  "market_cap_cr": 26690.4715264,
+  "market_cap_cr": 24021.0640896,
   "name": "Milky Mist Dairy Food Limited",
   "revenue_growth": 42.199999999999996,
-  "roe": 9.111321209048572,
+  "roe": 9.098901388965896,
   "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
   "sector": "Consumer Defensive",
   "source": "yfinance.Ticker.info"

@@ -1,0 +1,15 @@
+{
+  "avg_volume": 1596269.0,
+  "debt_equity": 2.5904599999999998,
+  "eps_growth": 252.8,
+  "fcf_positive": false,
+  "fetched_at": "2026-12-26T09:13:38+00:00",
+  "industry": "Specialty Industrial Machinery",
+  "market_cap_cr": 23797.2455424,
+  "name": "Diamond Power Infrastructure Limited",
+  "revenue_growth": 135.4,
+  "roe": 1151.7810000000002,
+  "roe_source": "returnOnEquity",
+  "sector": "Industrials",
+  "source": "yfinance.Ticker.info"
+}

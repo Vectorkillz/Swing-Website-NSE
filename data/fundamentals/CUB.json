@@ -1,15 +1,15 @@
 {
-  "avg_volume": 2911473.0,
+  "avg_volume": 5203671.0,
   "debt_equity": null,
-  "eps_growth": 25.2,
+  "eps_growth": 26.700000000000003,
   "fcf_positive": null,
-  "fetched_at": "2026-10-24T07:42:25+00:00",
+  "fetched_at": "2026-12-26T09:13:36+00:00",
   "industry": "Banks - Regional",
-  "market_cap_cr": 21997.4598656,
+  "market_cap_cr": 19503.6479488,
   "name": "City Union Bank Limited",
-  "revenue_growth": 23.3,
-  "roe": 13.278029468252841,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 27.0,
+  "roe": 14.113000000000001,
+  "roe_source": "returnOnEquity",
   "sector": "Financial Services",
   "source": "yfinance.Ticker.info"
 }
