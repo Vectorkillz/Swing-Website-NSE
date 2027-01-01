@@ -5,6 +5,55 @@
         "banned": 0,
         "below_min_score": 0,
         "breadth_above_ema200": 2,
+        "breadth_above_ema50": 1,
+        "breadth_hh_hl": 2,
+        "breadth_median_from_52w_high": -19.0741,
+        "breadth_median_roc20": 0.7607,
+        "breadth_median_rsi14": 49.0769,
+        "breadth_n": 6,
+        "breadth_near_52w_high": 0,
+        "breadth_near_52w_low": 1,
+        "breadth_roc20_positive": 3,
+        "breadth_rs_positive": 4,
+        "breadth_stage2": 2,
+        "breadth_stage4": 2,
+        "breadth_vol_surge": 0,
+        "candidates_long": 0,
+        "candidates_short": 0,
+        "data_unavailable": 2454,
+        "fundamentals_missing": 2,
+        "grade_a": 0,
+        "grade_ap": 0,
+        "grade_app": 0,
+        "grade_b": 0,
+        "grade_bp": 0,
+        "multibagger_strong": 0,
+        "multibagger_watch": 0,
+        "no_setup": 0,
+        "ranked_long": 0,
+        "ranked_short": 0,
+        "rejected_gate": 4,
+        "scanned": 2460,
+        "swing_suitable": 1,
+        "universe": 2460,
+        "usable": 6,
+        "warnings": [
+          "degraded:coverage 0.2% < 90%"
+        ]
+      },
+      "duration_s": 14.4,
+      "finished_at": "2027-01-01T18:56:14+00:00",
+      "job": "run_scan",
+      "n_errors": 0,
+      "run_id": "2027-01-01_v003_81a402f0",
+      "started_at": "2027-01-01T18:56:00+00:00",
+      "status": "degraded"
+    },
+    {
+      "counters": {
+        "banned": 0,
+        "below_min_score": 0,
+        "breadth_above_ema200": 2,
         "breadth_above_ema50": 2,
         "breadth_hh_hl": 1,
         "breadth_median_from_52w_high": -20.5829,
@@ -2204,19 +2253,6 @@
       "run_id": "2026-11-02_v003_8dc43675",
       "started_at": "2026-11-02T20:49:51+00:00",
       "status": "degraded"
-    },
-    {
-      "counters": {
-        "n_symbols": 219,
-        "source": "live"
-      },
-      "duration_s": 0.7,
-      "finished_at": "2026-11-01T09:35:43+00:00",
-      "job": "refresh_universe",
-      "n_errors": 0,
-      "run_id": null,
-      "started_at": "2026-11-01T09:35:42+00:00",
-      "status": "ok"
     },
     {
       "counters": {
