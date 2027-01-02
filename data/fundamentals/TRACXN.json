@@ -1,15 +1,15 @@
 {
-  "avg_volume": 159029.0,
+  "avg_volume": 203386.0,
   "debt_equity": null,
   "eps_growth": null,
-  "fcf_positive": null,
-  "fetched_at": "2026-09-16T04:55:01+00:00",
+  "fcf_positive": false,
+  "fetched_at": "2027-01-02T09:45:26+00:00",
   "industry": "Software - Application",
-  "market_cap_cr": 332.3094272,
+  "market_cap_cr": 241.9203584,
   "name": "Tracxn Technologies Limited",
-  "revenue_growth": -0.6,
-  "roe": -22.828091569104153,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 0.3,
+  "roe": -21.002000000000002,
+  "roe_source": "returnOnEquity",
   "sector": "Technology",
   "source": "yfinance.Ticker.info"
 }

@@ -1,0 +1,15 @@
+{
+  "avg_volume": 132459.0,
+  "debt_equity": 0.35623,
+  "eps_growth": 434.8,
+  "fcf_positive": true,
+  "fetched_at": "2027-01-02T09:44:52+00:00",
+  "industry": "Steel",
+  "market_cap_cr": 907.5154944,
+  "name": "Manaksia Steels Limited",
+  "revenue_growth": 59.699999999999996,
+  "roe": 22.174999,
+  "roe_source": "returnOnEquity",
+  "sector": "Basic Materials",
+  "source": "yfinance.Ticker.info"
+}

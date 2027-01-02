@@ -1,0 +1,15 @@
+{
+  "avg_volume": 4502.0,
+  "debt_equity": 0.45738999999999996,
+  "eps_growth": -34.9,
+  "fcf_positive": false,
+  "fetched_at": "2027-01-02T09:44:25+00:00",
+  "industry": "Packaged Foods",
+  "market_cap_cr": 148.8797312,
+  "name": "Dhunseri Tea & Industries Limited",
+  "revenue_growth": -11.600000000000001,
+  "roe": -2.7560001,
+  "roe_source": "returnOnEquity",
+  "sector": "Consumer Defensive",
+  "source": "yfinance.Ticker.info"
+}

@@ -1,15 +1,15 @@
 {
-  "avg_volume": 18816849.0,
+  "avg_volume": 18615429.0,
   "debt_equity": null,
-  "eps_growth": 201.9,
+  "eps_growth": 196.8,
   "fcf_positive": null,
-  "fetched_at": "2026-09-16T04:55:54+00:00",
+  "fetched_at": "2027-01-02T09:45:28+00:00",
   "industry": "Banks - Regional",
-  "market_cap_cr": 12560.900096,
+  "market_cap_cr": 10614.3039488,
   "name": "Ujjivan Small Finance Bank Limited",
-  "revenue_growth": 49.6,
-  "roe": 13.235483385787331,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 52.800000000000004,
+  "roe": 16.59,
+  "roe_source": "returnOnEquity",
   "sector": "Financial Services",
   "source": "yfinance.Ticker.info"
 }

@@ -1,15 +1,15 @@
 {
-  "avg_volume": 1090429.0,
-  "debt_equity": 2.4319,
-  "eps_growth": 268.40000000000003,
+  "avg_volume": 1956933.0,
+  "debt_equity": 2.88685,
+  "eps_growth": 127.3,
   "fcf_positive": null,
-  "fetched_at": "2026-09-15T14:28:23+00:00",
+  "fetched_at": "2027-01-02T09:44:56+00:00",
   "industry": "Credit Services",
-  "market_cap_cr": 2625.451008,
+  "market_cap_cr": 2364.4727296,
   "name": "Mufin Green Finance Limited",
-  "revenue_growth": 49.0,
-  "roe": 5.9946348989932385,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 40.699999999999996,
+  "roe": 10.546999999999999,
+  "roe_source": "returnOnEquity",
   "sector": "Financial Services",
   "source": "yfinance.Ticker.info"
 }

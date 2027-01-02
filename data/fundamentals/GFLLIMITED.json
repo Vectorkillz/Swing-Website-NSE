@@ -1,15 +1,15 @@
 {
-  "avg_volume": 91279.0,
+  "avg_volume": 145518.0,
   "debt_equity": null,
-  "eps_growth": null,
-  "fcf_positive": null,
-  "fetched_at": "2026-09-15T14:13:58+00:00",
+  "eps_growth": 97.0,
+  "fcf_positive": true,
+  "fetched_at": "2027-01-02T09:44:31+00:00",
   "industry": "Asset Management",
-  "market_cap_cr": 600.4961792,
+  "market_cap_cr": 686.4526848,
   "name": "GFL Limited",
-  "revenue_growth": 28.599999999999998,
-  "roe": 2.3614479251844056,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": 13.0,
+  "roe": 2.913,
+  "roe_source": "returnOnEquity",
   "sector": "Financial Services",
   "source": "yfinance.Ticker.info"
 }

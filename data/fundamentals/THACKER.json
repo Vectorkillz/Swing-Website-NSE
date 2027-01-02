@@ -1,0 +1,15 @@
+{
+  "avg_volume": 18.0,
+  "debt_equity": 0.00065,
+  "eps_growth": 21.5,
+  "fcf_positive": false,
+  "fetched_at": "2027-01-02T09:45:25+00:00",
+  "industry": "Asset Management",
+  "market_cap_cr": 106.3789184,
+  "name": "Thacker and Company Limited",
+  "revenue_growth": 4.8,
+  "roe": 10.6809996,
+  "roe_source": "returnOnEquity",
+  "sector": "Financial Services",
+  "source": "yfinance.Ticker.info"
+}

@@ -1,0 +1,15 @@
+{
+  "avg_volume": 559470.0,
+  "debt_equity": 0.56561,
+  "eps_growth": null,
+  "fcf_positive": null,
+  "fetched_at": "2027-01-02T09:44:09+00:00",
+  "industry": "Information Technology Services",
+  "market_cap_cr": 1100.2858496,
+  "name": "ArMee Infotech Limited",
+  "revenue_growth": -29.9,
+  "roe": 7.299272950870379,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "sector": "Technology",
+  "source": "yfinance.Ticker.info"
+}

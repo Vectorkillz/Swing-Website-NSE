@@ -1,0 +1,15 @@
+{
+  "avg_volume": 6705.0,
+  "debt_equity": null,
+  "eps_growth": -36.3,
+  "fcf_positive": null,
+  "fetched_at": "2027-01-02T09:45:02+00:00",
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "market_cap_cr": 118.813568,
+  "name": "Par Drugs and Chemicals Limited",
+  "revenue_growth": -4.3,
+  "roe": 11.509,
+  "roe_source": "returnOnEquity",
+  "sector": "Healthcare",
+  "source": "yfinance.Ticker.info"
+}

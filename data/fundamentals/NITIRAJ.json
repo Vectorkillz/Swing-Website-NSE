@@ -1,15 +1,15 @@
 {
-  "avg_volume": 4959.0,
+  "avg_volume": 748.0,
   "debt_equity": 0.00028000000000000003,
-  "eps_growth": null,
-  "fcf_positive": null,
-  "fetched_at": "2026-09-26T08:05:37+00:00",
+  "eps_growth": -49.1,
+  "fcf_positive": false,
+  "fetched_at": "2027-01-02T09:44:59+00:00",
   "industry": "Scientific & Technical Instruments",
-  "market_cap_cr": 223.307776,
+  "market_cap_cr": 184.5180032,
   "name": "Nitiraj Engineers Limited",
-  "revenue_growth": 78.8,
-  "roe": 2.932585296550344,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": -38.7,
+  "roe": 1.91,
+  "roe_source": "returnOnEquity",
   "sector": "Technology",
   "source": "yfinance.Ticker.info"
 }

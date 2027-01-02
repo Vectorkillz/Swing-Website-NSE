@@ -1,0 +1,15 @@
+{
+  "avg_volume": 249875.0,
+  "debt_equity": 0.10666,
+  "eps_growth": null,
+  "fcf_positive": false,
+  "fetched_at": "2027-01-02T09:44:07+00:00",
+  "industry": "Infrastructure Operations",
+  "market_cap_cr": 219.2694528,
+  "name": "ANNU PROJECTS LIMITED",
+  "revenue_growth": null,
+  "roe": 23.819000000000003,
+  "roe_source": "returnOnEquity",
+  "sector": "Industrials",
+  "source": "yfinance.Ticker.info"
+}

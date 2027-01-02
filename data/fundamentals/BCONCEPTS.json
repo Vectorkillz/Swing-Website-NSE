@@ -1,15 +1,15 @@
 {
-  "avg_volume": 17285.0,
-  "debt_equity": 2.19532,
-  "eps_growth": null,
+  "avg_volume": 12026.0,
+  "debt_equity": 2.09992,
+  "eps_growth": -54.1,
   "fcf_positive": null,
-  "fetched_at": "2026-09-15T14:03:53+00:00",
+  "fetched_at": "2027-01-02T09:44:14+00:00",
   "industry": "Footwear & Accessories",
-  "market_cap_cr": 192.5204736,
+  "market_cap_cr": 121.0242816,
   "name": "Brand Concepts Limited",
-  "revenue_growth": 11.0,
-  "roe": 1.1712987016651402,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": -1.4000000000000001,
+  "roe": -0.349,
+  "roe_source": "returnOnEquity",
   "sector": "Consumer Cyclical",
   "source": "yfinance.Ticker.info"
 }

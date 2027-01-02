@@ -1,0 +1,15 @@
+{
+  "avg_volume": 2295140.0,
+  "debt_equity": 0.40417000000000003,
+  "eps_growth": null,
+  "fcf_positive": null,
+  "fetched_at": "2027-01-02T09:44:41+00:00",
+  "industry": "Medical Devices",
+  "market_cap_cr": 7294.6638848,
+  "name": "INTEGRIS MEDTECH LIMITED",
+  "revenue_growth": 15.2,
+  "roe": 3.8297957327698575,
+  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "sector": "Healthcare",
+  "source": "yfinance.Ticker.info"
+}

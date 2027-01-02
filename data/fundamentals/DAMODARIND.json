@@ -1,0 +1,15 @@
+{
+  "avg_volume": 4416.0,
+  "debt_equity": 1.1084,
+  "eps_growth": 8.200000000000001,
+  "fcf_positive": true,
+  "fetched_at": "2027-01-02T09:44:22+00:00",
+  "industry": "Textile Manufacturing",
+  "market_cap_cr": 57.2014976,
+  "name": "Damodar Industries Limited",
+  "revenue_growth": 31.3,
+  "roe": 3.891,
+  "roe_source": "returnOnEquity",
+  "sector": "Consumer Cyclical",
+  "source": "yfinance.Ticker.info"
+}

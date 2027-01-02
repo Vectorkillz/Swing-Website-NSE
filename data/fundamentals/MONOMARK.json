@@ -1,0 +1,15 @@
+{
+  "avg_volume": 2399745.0,
+  "debt_equity": 0.77617,
+  "eps_growth": -53.0,
+  "fcf_positive": null,
+  "fetched_at": "2027-01-02T09:44:55+00:00",
+  "industry": "Metal Fabrication",
+  "market_cap_cr": null,
+  "name": "MONOMARK ENGINEERING (I)L",
+  "revenue_growth": 10.4,
+  "roe": null,
+  "roe_source": null,
+  "sector": "Industrials",
+  "source": "yfinance.Ticker.info"
+}

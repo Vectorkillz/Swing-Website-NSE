@@ -1,15 +1,15 @@
 {
-  "avg_volume": 308.0,
+  "avg_volume": 239.0,
   "debt_equity": 0.0003,
-  "eps_growth": null,
+  "eps_growth": -66.7,
   "fcf_positive": null,
-  "fetched_at": "2026-09-15T14:00:54+00:00",
+  "fetched_at": "2027-01-02T09:44:08+00:00",
   "industry": "Capital Markets",
-  "market_cap_cr": 53.9721792,
+  "market_cap_cr": 62.8809856,
   "name": "Apoorva Leasing Finance and Investment Company Limited",
-  "revenue_growth": -41.099999999999994,
-  "roe": 0.21379806485514607,
-  "roe_source": "derived:netIncomeToCommon/(bookValue*sharesOutstanding)",
+  "revenue_growth": -58.3,
+  "roe": 0.183,
+  "roe_source": "returnOnEquity",
   "sector": "Financial Services",
   "source": "yfinance.Ticker.info"
 }
